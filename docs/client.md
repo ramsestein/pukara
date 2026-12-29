@@ -63,9 +63,11 @@ contain inference text.
 
 When the model edits a placeholder in its answer, Pukara restores it with a
 single policy (`strict`): both brackets are required (`[NOMBRE_1]`). It
-tolerates case, `**…**`, inner spaces, translated labels, `s`/`'s` suffixes and
+tolerates case, inner spaces, translated labels, `s`/`'s` suffixes and
 inner newlines, and never restores a token already present in the original
-prompt.
+prompt. Asterisks around a placeholder are kept (`**[NOMBRE_1]**` becomes
+`**Ana Ruiz**`). An `s` directly after a placeholder is removed, so a partly
+detected `Torres` is restored as `Torre`.
 
 `strict` alters 0 % of placeholder-free text, even on adversarial tag-like
 tokens (`nombre_1`, `[ID_2`, `FECHA_3]`). `single_bracket` / `lost_brackets`

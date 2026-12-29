@@ -173,10 +173,15 @@ def _restore_all(text: str, ph_to_text: dict, original_tokens=None) -> str:
     """Restaura todos los placeholders en una sola pasada.
 
     Política strict: exige ambos corchetes `[TAG_n]`; tolera mayúsculas,
-    `**…**`, espacios internos, etiqueta traducida al inglés, sufijos
-    `s`/`'s` y salto de línea interno; nunca restaura un token de un único
-    elemento que ya aparecía en el prompt original. El número no puede ir
-    seguido de otro dígito ([NOMBRE_1] no se cuela en [NOMBRE_10]).
+    espacios internos, etiqueta traducida al inglés, sufijos `s`/`'s` y salto
+    de línea interno; conserva los asteriscos que rodean al placeholder, sean
+    del texto original o negrita añadida por el modelo; nunca restaura un token
+    de un único elemento que ya aparecía en el prompt original. El número no
+    puede ir seguido de otro dígito ([NOMBRE_1] no se cuela en [NOMBRE_10]).
+
+    Limitación conocida: una «s» pegada al placeholder se trata como sufijo
+    añadido por el modelo y se elimina. Si el detector solo captó «Torre» de
+    «Torres», se restaura «Torre».
 
     Se hace en una sola pasada, sin volver a leer el texto ya insertado: una
     sustitución nunca consume caracteres restaurados por otra (p. ej.
@@ -192,7 +197,7 @@ def _restore_all(text: str, ph_to_text: dict, original_tokens=None) -> str:
     alts = sorted(alias_to_tag, key=len, reverse=True)
     tag_alt = "(" + "|".join(re.escape(a) for a in alts) + ")"
     pat = re.compile(
-        r"\*{0,2}\[\s*" + tag_alt + r"[\s_]*(\d+)(?!\d)\s*\](?-i:'s|s)?\*{0,2}",
+        r"\[\s*" + tag_alt + r"[\s_]*(\d+)(?!\d)\s*\](?-i:'s|s)?",
         re.IGNORECASE,
     )
     token_spans = (
@@ -205,7 +210,7 @@ def _restore_all(text: str, ph_to_text: dict, original_tokens=None) -> str:
         orig = ph_to_text.get(ph)
         if orig is None:
             return m.group(0)
-        if not original_tokens or m.group(0).strip("*").lower() == ph.lower():
+        if not original_tokens or m.group(0).lower() == ph.lower():
             return orig
         s, e = m.start(), m.end()
         overlapping = [(ts, te) for ts, te in token_spans if ts < e and s < te]

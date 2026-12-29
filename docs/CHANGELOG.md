@@ -28,8 +28,15 @@ adheres to [Semantic Versioning](https://semver.org/).
 - The local endpoint answers 502 when the remote proxy is unreachable or its
   reply fails verification (previously the connection was closed without a
   response).
+- Restoration keeps the asterisks around a placeholder (`**Ana Ruiz**` in the
+  original text, or bold added by the model); they were removed before.
 - Documentation: forward-secrecy properties of HPKE and Noise-NK; run history of
   MEDDOCAN `test`; SHA-256 of the BERT weights in the 1.2.0 entry.
+
+### Known limitations
+
+- An `s` directly after a placeholder is treated as a suffix added by the model
+  and removed, so a partly detected `Torres` is restored as `Torre`.
 
 ## [1.2.1] - 2026-11-05
 
