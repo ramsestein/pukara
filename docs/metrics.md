@@ -14,9 +14,9 @@ are produced by scripts in `eval/` and versioned under `eval/results/`.
 - **MEDDOCAN is clean**: the model was not trained on MEDDOCAN. `train`
   (500 docs) is burned (regexes were derived from it) and not reported;
   `dev` (250) is for development/ablations; `test` (250) is the only
-  reported split, run once.
+  reported split (run history: `eval/PROTOCOL.md`).
 
-## MEDDOCAN test (out-of-distribution, single run)
+## MEDDOCAN test (out-of-distribution)
 
 _Pukara vs the Presidio standalone baselines (out-of-the-box and configured for Spanish), same evaluator, same metrics._
 
@@ -28,6 +28,7 @@ _Pukara vs the Presidio standalone baselines (out-of-the-box and configured for 
 | PHI neutralization | 93.5% (CI 92.7%–94.2%) | 56.2% (CI 55.2%–57.2%) | 62.3% (CI 61.1%–63.5%) |
 | Leakage wide | 5.2% (CI 2.8%–8.0%) | 100.0% (CI 100.0%–100.0%) | 99.2% (CI 98.0%–100.0%) |
 | Leakage direct | 1.6% (CI 0.4%–3.2%) | 100.0% (CI 100.0%–100.0%) | 99.2% (CI 98.0%–100.0%) |
+| Any annotated PHI missed (documents) | 78.8% (CI 74.0%–83.6%) | 100.0% (CI 100.0%–100.0%) | 100.0% (CI 100.0%–100.0%) |
 
 - Pukara revision `3d4cd0193a12`; Presidio revision `b3b67b1dbfd1`; Presidio ES revision `663fffd65916`.
 
@@ -91,9 +92,70 @@ Alphanumeric fragments of direct identifiers remain in 298 annotations and 219/2
 
 Round-trip without an LLM (pseudonymise → restore) on MEDDOCAN test: 250/250 documents exact.
 
+## Peer-review analyses (MEDDOCAN test)
+
+Descriptive breakdowns computed after the main results were known, with the frozen detector. They did not influence any choice.
+
+### Components
+
+| Metric | Rules only | BERT only | BERT + rules |
+|---|---|---|---|
+| Word F1 | 70.1% | 93.3% | 88.5% |
+| Span relaxed F1 | 73.2% | 85.2% | 85.7% |
+| Span strict F1 | 50.2% | 63.4% | 62.1% |
+| PHI neutralization | 64.2% | 91.8% | 93.5% |
+| Leakage direct | 76.4% | 16.8% | 1.6% |
+| Leakage wide | 77.6% | 23.2% | 5.2% |
+
+### Document regions and length
+
+| Region | Direct identifiers | Missed | All annotations | Neutralized |
+|---|---|---|---|---|
+| Structured header | 1492 | 2 | 3490 | 93.1% |
+| Clinical narrative | 18 | 1 | 841 | 92.7% |
+| Signature block | 529 | 1 | 1330 | 95.0% |
+
+| BERT windows | Documents | Neutralization (95% CI) | Direct leakage |
+|---|---|---|---|
+| 1 | 84 | 93.1% (92.1%–94.1%) | 2 |
+| 2 | 135 | 94.0% (93.2%–94.8%) | 2 |
+| 3+ | 31 | 92.3% (88.6%–95.2%) | 0 |
+
+Narrative evaluated alone, without header or signature: 774 of 841 annotations neutralized (92.0%).
+
+### Original MEDDOCAN classes
+
+`Replaced`: at least one prediction overlaps the annotation. `Nothing visible`: no letter or digit of it remains.
+
+| Original class | n | Pukara replaced | Pukara nothing visible | Presidio (OOTB) replaced | Presidio (OOTB) nothing visible | Presidio (ES) replaced | Presidio (ES) nothing visible |
+|---|---|---|---|---|---|---|---|
+| TERRITORIO | 956 | 83.7% | 79.5% | 56.2% | 55.6% | 56.8% | 56.3% |
+| FECHAS | 611 | 100.0% | 88.7% | 83.0% | 82.8% | 83.1% | 82.8% |
+| EDAD_SUJETO_ASISTENCIA | 518 | 93.8% | 92.7% | 0.4% | 0.0% | 8.9% | 8.1% |
+| NOMBRE_SUJETO_ASISTENCIA | 502 | 100.0% | 96.0% | 94.4% | 94.0% | 94.8% | 94.4% |
+| NOMBRE_PERSONAL_SANITARIO | 501 | 99.8% | 86.2% | 98.0% | 96.4% | 98.4% | 96.8% |
+| SEXO_SUJETO_ASISTENCIA | 461 | 71.4% | 71.2% | 6.9% | 6.9% | 19.5% | 19.5% |
+| CALLE | 413 | 99.8% | 87.2% | 80.6% | 3.9% | 82.6% | 4.6% |
+| PAIS | 363 | 97.2% | 97.2% | 98.1% | 98.1% | 98.6% | 98.6% |
+| ID_SUJETO_ASISTENCIA | 283 | 99.7% | 97.5% | 3.2% | 3.2% | 3.9% | 3.5% |
+| CORREO_ELECTRONICO | 249 | 100.0% | 99.6% | 99.6% | 99.2% | 99.6% | 99.2% |
+| ID_TITULACION_PERSONAL_SANITARIO | 234 | 100.0% | 99.2% | 12.8% | 12.4% | 63.7% | 63.7% |
+| ID_ASEGURAMIENTO | 198 | 100.0% | 0.5% | 11.1% | 6.1% | 20.7% | 14.1% |
+| HOSPITAL | 130 | 99.2% | 90.8% | 75.4% | 70.0% | 90.8% | 86.2% |
+| FAMILIARES_SUJETO_ASISTENCIA | 81 | 88.9% | 76.5% | 4.9% | 4.9% | 6.2% | 6.2% |
+| INSTITUCION | 67 | 67.2% | 34.3% | 43.3% | 38.8% | 88.1% | 80.6% |
+| ID_CONTACTO_ASISTENCIAL | 39 | 94.9% | 94.9% | 12.8% | 12.8% | 12.8% | 12.8% |
+| NUMERO_TELEFONO | 26 | 100.0% | 100.0% | 3.9% | 3.9% | 96.2% | 96.2% |
+| PROFESION | 9 | 100.0% | 100.0% | 0.0% | 0.0% | 0.0% | 0.0% |
+| NUMERO_FAX | 7 | 100.0% | 100.0% | 14.3% | 14.3% | 100.0% | 100.0% |
+| OTROS_SUJETO_ASISTENCIA | 7 | 71.4% | 57.1% | 0.0% | 0.0% | 0.0% | 0.0% |
+| CENTRO_SALUD | 6 | 100.0% | 100.0% | 83.3% | 66.7% | 100.0% | 83.3% |
+
+Results with real LLMs are in [`eval/llm/README.md`](../eval/llm/README.md).
+
 ## CARMEN-I (secondary, in-distribution upper bound)
 
-Not reported in v1.2.1: the BERT model was fine-tuned on CARMEN-I and the corpus requires credentialed access (PhysioNet). Researchers with access can run `make eval-carmen` with the corpus under `data/carmen`.
+Not reported: the BERT model was fine-tuned on CARMEN-I and the corpus requires credentialed access (PhysioNet). Researchers with access can run `make eval-carmen` with the corpus under `data/carmen`.
 
 ## Over-redaction (non-PHI tokens altered)
 

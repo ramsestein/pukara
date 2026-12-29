@@ -1,0 +1,619 @@
+{
+  "entorno": {
+    "ollama": "0.40.21",
+    "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+    "vram_gb": 15.9208984375,
+    "modelos": [
+      {
+        "fecha": "2026-12-24T13:09:22+0900",
+        "ollama": "0.40.21",
+        "nombre": "qwen4:latest",
+        "gb": 36.981025364,
+        "digest": "2590105c1e3ff8b0af8a47323af2ad954b1d4d547ff93b56ec765f9967d397cd",
+        "familia": "qwen4exp",
+        "parametros": "56.4B",
+        "cuantizacion": "Q4_K_M",
+        "piensa": true
+      },
+      {
+        "fecha": "2026-12-24T15:03:06+0900",
+        "ollama": "0.40.21",
+        "nombre": "hdnh2006/salamandra-2b-instruct:latest",
+        "gb": 1.50609133,
+        "digest": "39227831dceb34862d6589466810adcd70f79983b1f225eba72d52c545a75915",
+        "familia": "llama",
+        "parametros": "2.3B",
+        "cuantizacion": "Q4_K_M",
+        "piensa": false
+      }
+    ],
+    "docs": [
+      "S1130-05582011000200005-1",
+      "S0004-06142010000500011-1",
+      "S0004-06142006000900015-1",
+      "S1134-80462004000400007-1",
+      "S0211-69952013000200025-1",
+      "S0210-56912008000200007-1",
+      "S0210-56912006000300007-2",
+      "S0210-48062004000500011-1",
+      "S1132-62552015000100006-1",
+      "S0004-06142009000900011-1",
+      "S1130-05582017000300150-3",
+      "S1889-836X2015000100003-1",
+      "S1139-76322017000200009-1",
+      "S1130-01082006000700014-1",
+      "S0004-06142009000100010-3",
+      "S1130-01082009000700015-1",
+      "S0365-66912008000100007-2",
+      "S0004-06142007000500014-1",
+      "S0004-06142007000100015-1",
+      "S0004-06142009000200013-1",
+      "S0210-48062010000100019-3",
+      "S0210-56912006000800008-1",
+      "S0376-78922016000300005-1",
+      "S1130-01082010000100021-1",
+      "S1889-836X2015000200005-2",
+      "S1130-01082008000500017-2",
+      "S0210-48062009000600016-1",
+      "S1130-63432014000100012-1",
+      "S1130-05582012000300006-1",
+      "S1130-63432013000300013-1",
+      "S1699-695X2014000300006-1",
+      "S0365-66912007001200011-1",
+      "S0210-48062010000100019-4",
+      "S0365-66912011000900005-1",
+      "S1130-01082009000600013-1",
+      "S0211-69952013000500035-1",
+      "S1137-66272011000100013-2",
+      "S0004-06142006000500011-1",
+      "S1134-80462008000200008-1",
+      "S1137-66272010000300010-1",
+      "S0210-48062006000300014-1",
+      "S1130-14732006000500005-1",
+      "S1698-69462006000100017-1",
+      "S0212-71992007000200007-1",
+      "S1137-66272013000200023-1",
+      "S0210-48062006000200017-1",
+      "S1139-76322017000200016-3",
+      "S1134-80462008000800003-1",
+      "S0212-71992006000900007-1",
+      "S1699-695X2015000300013-1"
+    ],
+    "python": "3.11.9",
+    "sistema": "Windows-10-10.0.26300-SP0",
+    "torch": "2.15.0+cpu",
+    "transformers": "5.22.1",
+    "tokenizers": "0.23.3",
+    "sha256_src_pukara": "15a40485f495ce9581907669883ded6638f348dc7cc17b944e6fdc023b55b6c8",
+    "bert_sha256": "a8b2976c284b72db42adf97df8d5a1609ca477f3abdae71a5d201d4d3ff89acd",
+    "fecha": "2026-12-24T15:03:06+0900"
+  },
+  "intentos_fallidos": 7,
+  "modelos": {
+    "qwen4:latest": {
+      "documentos": 50,
+      "llamadas_sin_respuesta": 0,
+      "respuestas_cortadas": 0,
+      "placeholders": {
+        "resumen/pukara": {
+          "exactos": 140,
+          "alterados_restaurados": 0,
+          "sin_resolver": 0,
+          "inventados": 0,
+          "respuestas": 50,
+          "respuestas_con_restos": 0,
+          "ejemplos": []
+        },
+        "resumen/pukara_aviso": {
+          "exactos": 298,
+          "alterados_restaurados": 0,
+          "sin_resolver": 0,
+          "inventados": 0,
+          "respuestas": 50,
+          "respuestas_con_restos": 0,
+          "ejemplos": []
+        },
+        "extraccion/pukara": {
+          "exactos": 439,
+          "alterados_restaurados": 0,
+          "sin_resolver": 0,
+          "inventados": 0,
+          "respuestas": 50,
+          "respuestas_con_restos": 0,
+          "ejemplos": []
+        },
+        "extraccion/pukara_aviso": {
+          "exactos": 450,
+          "alterados_restaurados": 0,
+          "sin_resolver": 0,
+          "inventados": 0,
+          "respuestas": 50,
+          "respuestas_con_restos": 0,
+          "ejemplos": []
+        }
+      },
+      "extraccion": {
+        "original_1": {
+          "campos": 398,
+          "correcto": 398,
+          "json_invalido": 0,
+          "json_invalido_antes_de_restaurar": 0,
+          "exactitud": 1.0,
+          "por_campo": {
+            "nombre": {
+              "correcto": 48
+            },
+            "apellidos": {
+              "correcto": 50
+            },
+            "numero_historia": {
+              "correcto": 50
+            },
+            "fecha_nacimiento": {
+              "correcto": 50
+            },
+            "fecha_ingreso": {
+              "correcto": 50
+            },
+            "medico": {
+              "correcto": 50
+            },
+            "edad": {
+              "correcto": 50
+            },
+            "localidad": {
+              "correcto": 50
+            }
+          }
+        },
+        "pukara": {
+          "campos": 398,
+          "correcto": 347,
+          "parcial": 28,
+          "otra_entidad": 18,
+          "vacio": 5,
+          "json_invalido": 1,
+          "json_invalido_antes_de_restaurar": 0,
+          "exactitud": 0.8719,
+          "por_campo": {
+            "nombre": {
+              "correcto": 48
+            },
+            "apellidos": {
+              "correcto": 50
+            },
+            "numero_historia": {
+              "parcial": 27,
+              "otra_entidad": 17,
+              "vacio": 5,
+              "correcto": 1
+            },
+            "fecha_nacimiento": {
+              "correcto": 50
+            },
+            "fecha_ingreso": {
+              "correcto": 50
+            },
+            "medico": {
+              "correcto": 50
+            },
+            "edad": {
+              "correcto": 50
+            },
+            "localidad": {
+              "correcto": 48,
+              "parcial": 1,
+              "otra_entidad": 1
+            }
+          },
+          "diferencia_frente_a_original": [
+            -0.1282,
+            -0.1339,
+            -0.125
+          ]
+        },
+        "pukara_aviso": {
+          "campos": 398,
+          "correcto": 347,
+          "otra_entidad": 17,
+          "parcial": 31,
+          "vacio": 3,
+          "json_invalido": 4,
+          "json_invalido_antes_de_restaurar": 0,
+          "exactitud": 0.8719,
+          "por_campo": {
+            "nombre": {
+              "correcto": 48
+            },
+            "apellidos": {
+              "correcto": 50
+            },
+            "numero_historia": {
+              "otra_entidad": 17,
+              "parcial": 29,
+              "correcto": 1,
+              "vacio": 3
+            },
+            "fecha_nacimiento": {
+              "correcto": 50
+            },
+            "fecha_ingreso": {
+              "correcto": 50
+            },
+            "medico": {
+              "correcto": 49,
+              "parcial": 1
+            },
+            "edad": {
+              "correcto": 50
+            },
+            "localidad": {
+              "correcto": 49,
+              "parcial": 1
+            }
+          },
+          "diferencia_frente_a_original": [
+            -0.1282,
+            -0.1336,
+            -0.125
+          ]
+        }
+      },
+      "resumen": {
+        "documentos": 50,
+        "original_vs_original": [
+          0.8304,
+          0.8042,
+          0.8556
+        ],
+        "pukara_vs_original": [
+          0.7193,
+          0.6977,
+          0.742
+        ],
+        "diferencia_pukara": [
+          -0.1111,
+          -0.1366,
+          -0.0876
+        ],
+        "pukara_aviso_vs_original": [
+          0.7345,
+          0.7138,
+          0.7571
+        ],
+        "diferencia_pukara_aviso": [
+          -0.0959,
+          -0.1207,
+          -0.0714
+        ],
+        "numeros_que_no_estan_en_el_texto": {
+          "original_1": {
+            "n": 16,
+            "de": 165
+          },
+          "original_2": {
+            "n": 13,
+            "de": 158
+          },
+          "pukara": {
+            "n": 14,
+            "de": 162
+          },
+          "pukara_aviso": {
+            "n": 13,
+            "de": 177
+          }
+        }
+      },
+      "segundos_medianos": {
+        "original_1": 22.87,
+        "pukara": 25.03
+      }
+    },
+    "hdnh2006/salamandra-2b-instruct:latest": {
+      "documentos": 50,
+      "llamadas_sin_respuesta": 7,
+      "respuestas_cortadas": 133,
+      "placeholders": {
+        "resumen/pukara": {
+          "exactos": 353,
+          "alterados_restaurados": 0,
+          "sin_resolver": 2,
+          "inventados": 2,
+          "respuestas": 50,
+          "respuestas_con_restos": 1,
+          "ejemplos": [
+            "[APELLIDOS_4]",
+            "[ID_4]"
+          ]
+        },
+        "resumen/pukara_aviso": {
+          "exactos": 519,
+          "alterados_restaurados": 0,
+          "sin_resolver": 69,
+          "inventados": 48,
+          "respuestas": 50,
+          "respuestas_con_restos": 2,
+          "ejemplos": [
+            "[APELLIDOS_3]",
+            "ID_3",
+            "[NASS_3]",
+            "[APELLIDOS_1]",
+            "[APELLIDOS_2]",
+            "[TELEFONO_5]",
+            "[NÚMERO_COL_1]"
+          ]
+        },
+        "extraccion/pukara": {
+          "exactos": 488,
+          "alterados_restaurados": 0,
+          "sin_resolver": 1140,
+          "inventados": 27,
+          "respuestas": 48,
+          "respuestas_con_restos": 36,
+          "ejemplos": [
+            "FECHA_2",
+            "TELEFONO_1",
+            "NOMBRE_2",
+            "FECHA_1",
+            "NOMBRE_3",
+            "NOMBRE_1",
+            "TELEFONO_2",
+            "NOMBRE_4",
+            "ID_1",
+            "TELEFONO_3"
+          ]
+        },
+        "extraccion/pukara_aviso": {
+          "exactos": 215,
+          "alterados_restaurados": 0,
+          "sin_resolver": 1153,
+          "inventados": 13,
+          "respuestas": 48,
+          "respuestas_con_restos": 45,
+          "ejemplos": [
+            "FECHA_2",
+            "NOMBRE_3",
+            "FECHA_1",
+            "NOMBRE_1",
+            "NOMBRE_4",
+            "TELEFONO_2",
+            "TELEFONO_1",
+            "NOMBRE_2",
+            "NOMBRE_5",
+            "LUGAR_6"
+          ]
+        }
+      },
+      "extraccion": {
+        "original_1": {
+          "campos": 358,
+          "vacio": 294,
+          "correcto": 48,
+          "parcial": 11,
+          "otra_entidad": 2,
+          "otro_error": 3,
+          "json_invalido": 37,
+          "json_invalido_antes_de_restaurar": 37,
+          "exactitud": 0.1341,
+          "por_campo": {
+            "nombre": {
+              "vacio": 35,
+              "correcto": 8
+            },
+            "apellidos": {
+              "vacio": 37,
+              "correcto": 8
+            },
+            "numero_historia": {
+              "vacio": 37,
+              "correcto": 6,
+              "otra_entidad": 1,
+              "parcial": 1
+            },
+            "fecha_nacimiento": {
+              "vacio": 37,
+              "correcto": 5,
+              "otro_error": 2,
+              "parcial": 1
+            },
+            "fecha_ingreso": {
+              "vacio": 37,
+              "correcto": 5,
+              "otro_error": 1,
+              "parcial": 2
+            },
+            "medico": {
+              "vacio": 37,
+              "correcto": 8
+            },
+            "edad": {
+              "vacio": 37,
+              "parcial": 7,
+              "correcto": 1
+            },
+            "localidad": {
+              "vacio": 37,
+              "correcto": 7,
+              "otra_entidad": 1
+            }
+          }
+        },
+        "pukara": {
+          "campos": 358,
+          "vacio": 332,
+          "sin_resolver": 12,
+          "otra_entidad": 1,
+          "otro_error": 7,
+          "parcial": 1,
+          "correcto": 5,
+          "json_invalido": 41,
+          "json_invalido_antes_de_restaurar": 40,
+          "exactitud": 0.014,
+          "por_campo": {
+            "nombre": {
+              "vacio": 38,
+              "sin_resolver": 2,
+              "otra_entidad": 1,
+              "correcto": 2
+            },
+            "apellidos": {
+              "vacio": 40,
+              "sin_resolver": 2,
+              "otro_error": 1,
+              "correcto": 2
+            },
+            "numero_historia": {
+              "vacio": 44,
+              "otro_error": 1
+            },
+            "fecha_nacimiento": {
+              "vacio": 42,
+              "sin_resolver": 2,
+              "otro_error": 1
+            },
+            "fecha_ingreso": {
+              "vacio": 42,
+              "sin_resolver": 2,
+              "otro_error": 1
+            },
+            "medico": {
+              "vacio": 43,
+              "sin_resolver": 1,
+              "parcial": 1
+            },
+            "edad": {
+              "vacio": 42,
+              "sin_resolver": 2,
+              "otro_error": 1
+            },
+            "localidad": {
+              "vacio": 41,
+              "sin_resolver": 1,
+              "correcto": 1,
+              "otro_error": 2
+            }
+          },
+          "diferencia_frente_a_original": [
+            -0.1194,
+            -0.2056,
+            -0.0389
+          ]
+        },
+        "pukara_aviso": {
+          "campos": 358,
+          "sin_resolver": 21,
+          "otro_error": 10,
+          "vacio": 319,
+          "parcial": 2,
+          "correcto": 6,
+          "json_invalido": 38,
+          "json_invalido_antes_de_restaurar": 38,
+          "exactitud": 0.0168,
+          "por_campo": {
+            "nombre": {
+              "sin_resolver": 5,
+              "vacio": 36,
+              "otro_error": 1,
+              "correcto": 1
+            },
+            "apellidos": {
+              "sin_resolver": 6,
+              "vacio": 38,
+              "otro_error": 1
+            },
+            "numero_historia": {
+              "otro_error": 4,
+              "vacio": 41
+            },
+            "fecha_nacimiento": {
+              "sin_resolver": 2,
+              "vacio": 41,
+              "otro_error": 1,
+              "correcto": 1
+            },
+            "fecha_ingreso": {
+              "sin_resolver": 2,
+              "vacio": 41,
+              "otro_error": 1,
+              "correcto": 1
+            },
+            "medico": {
+              "sin_resolver": 1,
+              "vacio": 41,
+              "parcial": 2,
+              "correcto": 1
+            },
+            "edad": {
+              "sin_resolver": 2,
+              "vacio": 41,
+              "otro_error": 1,
+              "correcto": 1
+            },
+            "localidad": {
+              "sin_resolver": 3,
+              "vacio": 40,
+              "otro_error": 1,
+              "correcto": 1
+            }
+          },
+          "diferencia_frente_a_original": [
+            -0.1167,
+            -0.2111,
+            -0.025
+          ]
+        }
+      },
+      "resumen": {
+        "documentos": 50,
+        "original_vs_original": [
+          0.7507,
+          0.6735,
+          0.8268
+        ],
+        "pukara_vs_original": [
+          0.7614,
+          0.7013,
+          0.8198
+        ],
+        "diferencia_pukara": [
+          0.0106,
+          -0.0487,
+          0.0625
+        ],
+        "pukara_aviso_vs_original": [
+          0.6933,
+          0.6237,
+          0.7642
+        ],
+        "diferencia_pukara_aviso": [
+          -0.0574,
+          -0.1389,
+          0.0185
+        ],
+        "numeros_que_no_estan_en_el_texto": {
+          "original_1": {
+            "n": 0,
+            "de": 301
+          },
+          "original_2": {
+            "n": 1,
+            "de": 341
+          },
+          "pukara": {
+            "n": 22,
+            "de": 342
+          },
+          "pukara_aviso": {
+            "n": 67,
+            "de": 379
+          }
+        }
+      },
+      "segundos_medianos": {
+        "original_1": 17.84,
+        "pukara": 25.14
+      }
+    }
+  }
+}

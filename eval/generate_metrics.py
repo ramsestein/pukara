@@ -69,6 +69,81 @@ def _rate(block):
     return f"{_pct(block['rate'])} (CI {_rate_ci(block)})"
 
 
+def _revision_lines() -> list:
+    """Análisis de la revisión por pares (v1.2.2): eval/revision.py y afines."""
+    bert, regex = load("ablate_test_bert.json"), load("ablate_test_regex.json")
+    full, rev = load("meddocan.json"), load("revision.json")
+    orig = load("original_classes.json")
+    if not (bert and regex and full and rev and orig):
+        return []
+    systems = [("Rules only", regex), ("BERT only", bert), ("BERT + rules", full)]
+
+    def row(name, fn):
+        return f"| {name} | " + " | ".join(fn(d) for _, d in systems) + " |"
+
+    lines = [
+        "## Peer-review analyses (MEDDOCAN test)",
+        "",
+        "Descriptive breakdowns computed after the main results were known, with "
+        "the frozen detector. They did not influence any choice.",
+        "",
+        "### Components",
+        "",
+        "| Metric | " + " | ".join(n for n, _ in systems) + " |",
+        "|" + "---|" * 4,
+        row("Word F1", lambda d: _pct(d["word_level"]["f1"])),
+        row("Span relaxed F1", lambda d: _pct(d["span_relaxed"]["f1"])),
+        row("Span strict F1", lambda d: _pct(d["span_strict"]["f1"])),
+        row("PHI neutralization", lambda d: _pct(d["phi_neutralization"]["rate"])),
+        row("Leakage direct", lambda d: _pct(d["leakage"]["direct"]["rate"])),
+        row("Leakage wide", lambda d: _pct(d["leakage"]["wide"]["rate"])),
+        "",
+        "### Document regions and length",
+        "",
+        "| Region | Direct identifiers | Missed | All annotations | Neutralized |",
+        "|---|---|---|---|---|",
+    ]
+    names = {"header": "Structured header", "body": "Clinical narrative",
+             "signature": "Signature block"}
+    for key, name in names.items():
+        a, d = rev["by_region"][key]["all"], rev["by_region"][key]["direct"]
+        lines.append(f"| {name} | {d['total']} | {d['missed']} | {a['total']} | "
+                     f"{_pct(a['neutralized'] / a['total'])} |")
+    lines += ["", "| BERT windows | Documents | Neutralization (95% CI) | Direct leakage |",
+              "|---|---|---|---|"]
+    for key, w in rev["by_windows"].items():
+        lo, hi = w["ci95"]
+        lines.append(f"| {key} | {w['documents']} | {_pct(w['neutralization'])} "
+                     f"({_pct(lo)}–{_pct(hi)}) | {w['direct_leak']} |")
+    b = rev["body_only"]
+    lines += [
+        "",
+        f"Narrative evaluated alone, without header or signature: {b['neutralized']} of "
+        f"{b['annotations']} annotations neutralized "
+        f"({_pct(b['neutralized'] / b['annotations'])}).",
+        "",
+        "### Original MEDDOCAN classes",
+        "",
+        "`Replaced`: at least one prediction overlaps the annotation. `Nothing "
+        "visible`: no letter or digit of it remains.",
+        "",
+        "| Original class | n | Pukara replaced | Pukara nothing visible | "
+        "Presidio (OOTB) replaced | Presidio (OOTB) nothing visible | "
+        "Presidio (ES) replaced | Presidio (ES) nothing visible |",
+        "|" + "---|" * 8,
+    ]
+    modes = ("combined", "presidio", "presidio_es")
+    for lab, c in sorted(orig["classes"].items(), key=lambda x: -x[1]["support"]):
+        cells = [_pct(c[m][k]) for m in modes for k in ("neutralized_rate", "full_rate")]
+        lines.append(f"| {lab} | {c['support']} | " + " | ".join(cells) + " |")
+    lines += [
+        "",
+        "Results with real LLMs are in [`eval/llm/README.md`](../eval/llm/README.md).",
+        "",
+    ]
+    return lines
+
+
 def main() -> int:
     meddocan = load("meddocan.json")
     carmen = load("carmen_pukara.json")
@@ -108,9 +183,9 @@ def main() -> int:
         "- **MEDDOCAN is clean**: the model was not trained on MEDDOCAN. `train`",
         "  (500 docs) is burned (regexes were derived from it) and not reported;",
         "  `dev` (250) is for development/ablations; `test` (250) is the only",
-        "  reported split, run once.",
+        "  reported split (run history: `eval/PROTOCOL.md`).",
         "",
-        "## MEDDOCAN test (out-of-distribution, single run)",
+        "## MEDDOCAN test (out-of-distribution)",
         "",
     ]
 
@@ -138,6 +213,7 @@ def main() -> int:
             f"| PHI neutralization | {_row(lambda d: _rate(d['phi_neutralization']))} |",
             f"| Leakage wide | {_row(lambda d: _rate(d['leakage']['wide']))} |",
             f"| Leakage direct | {_row(lambda d: _rate(d['leakage']['direct']))} |",
+            f"| Any annotated PHI missed (documents) | {_row(lambda d: _rate(d['leakage']['any_phi']))} |",
             "",
             f"- Pukara revision `{meddocan['code_revision'][:12]}`; "
             f"Presidio revision `{presidio_meddocan['code_revision'][:12] if presidio_meddocan else '—'}`; "
@@ -270,6 +346,7 @@ def main() -> int:
     else:
         lines += ["No MEDDOCAN results yet.\n"]
 
+    lines += _revision_lines()
     lines += ["## CARMEN-I (secondary, in-distribution upper bound)", ""]
     if carmen:
         systems = [
@@ -297,6 +374,7 @@ def main() -> int:
             f"| PHI neutralization | {_row(lambda d: _rate(d['phi_neutralization']))} |",
             f"| Leakage wide | {_row(lambda d: _rate(d['leakage']['wide']))} |",
             f"| Leakage direct | {_row(lambda d: _rate(d['leakage']['direct']))} |",
+            f"| Any annotated PHI missed (documents) | {_row(lambda d: _rate(d['leakage']['any_phi']))} |",
             "",
             "_The external `ramsestein/presidio_carmen` repository is cited only as a "
             "source evaluation (`es_core_news_md`, 1,000 docs, character Jaccard) and "
@@ -304,7 +382,7 @@ def main() -> int:
             "",
         ]
     else:
-        lines += ["Not reported in v1.2.1: the BERT model was fine-tuned on CARMEN-I and the corpus requires credentialed access (PhysioNet). Researchers with access can run `make eval-carmen` with the corpus under `data/carmen`.\n"]
+        lines += ["Not reported: the BERT model was fine-tuned on CARMEN-I and the corpus requires credentialed access (PhysioNet). Researchers with access can run `make eval-carmen` with the corpus under `data/carmen`.\n"]
 
     lines += ["## Over-redaction (non-PHI tokens altered)", ""]
     if over_redaction_test:

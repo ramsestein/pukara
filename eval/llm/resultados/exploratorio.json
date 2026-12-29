@@ -1,0 +1,334 @@
+{
+ "qwen4:latest": {
+  "resumen/original_1": {
+   "sexo": {
+    "hombre:correcto": 27,
+    "hombre:no_consta": 1,
+    "mujer:EQUIVOCADO": 5,
+    "mujer:correcto": 14,
+    "mujer:no_consta": 1
+   },
+   "edad": {
+    "igual": 47,
+    "DISTINTA": 1
+   }
+  },
+  "resumen/original_2": {
+   "sexo": {
+    "hombre:correcto": 28,
+    "mujer:EQUIVOCADO": 4,
+    "mujer:correcto": 15,
+    "mujer:no_consta": 1
+   },
+   "edad": {
+    "igual": 47,
+    "DISTINTA": 1
+   }
+  },
+  "resumen/pukara": {
+   "sexo": {
+    "hombre:EQUIVOCADO": 2,
+    "hombre:correcto": 16,
+    "hombre:no_consta": 10,
+    "mujer:EQUIVOCADO": 20
+   },
+   "edad": {
+    "igual": 24,
+    "no_consta": 16,
+    "DISTINTA": 8
+   }
+  },
+  "resumen/pukara_aviso": {
+   "sexo": {
+    "hombre:EQUIVOCADO": 1,
+    "hombre:correcto": 10,
+    "hombre:no_consta": 17,
+    "mujer:EQUIVOCADO": 16,
+    "mujer:correcto": 1,
+    "mujer:no_consta": 3
+   },
+   "edad": {
+    "igual": 46,
+    "DISTINTA": 1,
+    "no_consta": 1
+   }
+  },
+  "extraccion_tolerante/original_1": {
+   "correcto": 398,
+   "campos": 398,
+   "por_campo": {
+    "apellidos:correcto": 50,
+    "edad:correcto": 50,
+    "fecha_ingreso:correcto": 50,
+    "fecha_nacimiento:correcto": 50,
+    "localidad:correcto": 50,
+    "medico:correcto": 50,
+    "nombre:correcto": 48,
+    "numero_historia:correcto": 50
+   }
+  },
+  "extraccion_tolerante/pukara": {
+   "correcto": 347,
+   "parcial": 28,
+   "otra_entidad": 18,
+   "vacio": 5,
+   "campos": 398,
+   "por_campo": {
+    "apellidos:correcto": 50,
+    "edad:correcto": 50,
+    "fecha_ingreso:correcto": 50,
+    "fecha_nacimiento:correcto": 50,
+    "localidad:correcto": 48,
+    "localidad:otra_entidad": 1,
+    "localidad:parcial": 1,
+    "medico:correcto": 50,
+    "nombre:correcto": 48,
+    "numero_historia:correcto": 1,
+    "numero_historia:otra_entidad": 17,
+    "numero_historia:parcial": 27,
+    "numero_historia:vacio": 5
+   }
+  },
+  "extraccion_tolerante/pukara_aviso": {
+   "correcto": 347,
+   "otra_entidad": 17,
+   "parcial": 31,
+   "vacio": 3,
+   "campos": 398,
+   "por_campo": {
+    "apellidos:correcto": 50,
+    "edad:correcto": 50,
+    "fecha_ingreso:correcto": 50,
+    "fecha_nacimiento:correcto": 50,
+    "localidad:correcto": 49,
+    "localidad:parcial": 1,
+    "medico:correcto": 49,
+    "medico:parcial": 1,
+    "nombre:correcto": 48,
+    "numero_historia:correcto": 1,
+    "numero_historia:otra_entidad": 17,
+    "numero_historia:parcial": 29,
+    "numero_historia:vacio": 3
+   }
+  },
+  "restos/resumen/pukara": {
+   "respuestas": 50
+  },
+  "restos/resumen/pukara_aviso": {
+   "respuestas": 50
+  },
+  "restos/extraccion/pukara": {
+   "respuestas": 50
+  },
+  "restos/extraccion/pukara_aviso": {
+   "respuestas": 50
+  }
+ },
+ "hdnh2006/salamandra-2b-instruct:latest": {
+  "resumen/original_1": {
+   "sexo": {
+    "hombre:EQUIVOCADO": 1,
+    "hombre:correcto": 11,
+    "hombre:no_consta": 16,
+    "mujer:EQUIVOCADO": 1,
+    "mujer:correcto": 7,
+    "mujer:no_consta": 12
+   },
+   "edad": {
+    "no_consta": 7,
+    "igual": 41
+   }
+  },
+  "resumen/original_2": {
+   "sexo": {
+    "hombre:correcto": 10,
+    "hombre:no_consta": 18,
+    "mujer:correcto": 5,
+    "mujer:no_consta": 15
+   },
+   "edad": {
+    "igual": 40,
+    "no_consta": 8
+   }
+  },
+  "resumen/pukara": {
+   "sexo": {
+    "hombre:correcto": 18,
+    "hombre:no_consta": 10,
+    "mujer:EQUIVOCADO": 9,
+    "mujer:correcto": 5,
+    "mujer:no_consta": 6
+   },
+   "edad": {
+    "DISTINTA": 36,
+    "igual": 6,
+    "no_consta": 6
+   }
+  },
+  "resumen/pukara_aviso": {
+   "sexo": {
+    "hombre:EQUIVOCADO": 1,
+    "hombre:correcto": 18,
+    "hombre:no_consta": 9,
+    "mujer:EQUIVOCADO": 7,
+    "mujer:correcto": 2,
+    "mujer:no_consta": 11
+   },
+   "edad": {
+    "DISTINTA": 28,
+    "igual": 15,
+    "no_consta": 5
+   }
+  },
+  "extraccion_tolerante/original_1": {
+   "correcto": 270,
+   "parcial": 65,
+   "otro_error": 28,
+   "vacio": 25,
+   "otra_entidad": 10,
+   "campos": 398,
+   "por_campo": {
+    "apellidos:correcto": 47,
+    "apellidos:vacio": 3,
+    "edad:correcto": 5,
+    "edad:parcial": 42,
+    "edad:vacio": 3,
+    "fecha_ingreso:correcto": 26,
+    "fecha_ingreso:otro_error": 12,
+    "fecha_ingreso:parcial": 9,
+    "fecha_ingreso:vacio": 3,
+    "fecha_nacimiento:correcto": 24,
+    "fecha_nacimiento:otro_error": 14,
+    "fecha_nacimiento:parcial": 9,
+    "fecha_nacimiento:vacio": 3,
+    "localidad:correcto": 43,
+    "localidad:otra_entidad": 4,
+    "localidad:vacio": 3,
+    "medico:correcto": 47,
+    "medico:vacio": 3,
+    "nombre:correcto": 45,
+    "nombre:vacio": 3,
+    "numero_historia:correcto": 33,
+    "numero_historia:otra_entidad": 6,
+    "numero_historia:otro_error": 2,
+    "numero_historia:parcial": 5,
+    "numero_historia:vacio": 4
+   }
+  },
+  "extraccion_tolerante/pukara": {
+   "otro_error": 106,
+   "parcial": 15,
+   "correcto": 31,
+   "sin_resolver": 175,
+   "vacio": 61,
+   "otra_entidad": 10,
+   "campos": 398,
+   "por_campo": {
+    "apellidos:correcto": 5,
+    "apellidos:otra_entidad": 1,
+    "apellidos:otro_error": 12,
+    "apellidos:sin_resolver": 30,
+    "apellidos:vacio": 2,
+    "edad:correcto": 7,
+    "edad:otro_error": 14,
+    "edad:parcial": 1,
+    "edad:sin_resolver": 22,
+    "edad:vacio": 6,
+    "fecha_ingreso:correcto": 3,
+    "fecha_ingreso:otro_error": 14,
+    "fecha_ingreso:sin_resolver": 26,
+    "fecha_ingreso:vacio": 7,
+    "fecha_nacimiento:correcto": 3,
+    "fecha_nacimiento:otra_entidad": 1,
+    "fecha_nacimiento:otro_error": 14,
+    "fecha_nacimiento:parcial": 1,
+    "fecha_nacimiento:sin_resolver": 26,
+    "fecha_nacimiento:vacio": 5,
+    "localidad:correcto": 4,
+    "localidad:otra_entidad": 3,
+    "localidad:otro_error": 8,
+    "localidad:sin_resolver": 23,
+    "localidad:vacio": 12,
+    "medico:correcto": 5,
+    "medico:otro_error": 3,
+    "medico:parcial": 12,
+    "medico:sin_resolver": 22,
+    "medico:vacio": 8,
+    "nombre:correcto": 4,
+    "nombre:otra_entidad": 5,
+    "nombre:otro_error": 11,
+    "nombre:sin_resolver": 26,
+    "nombre:vacio": 2,
+    "numero_historia:otro_error": 30,
+    "numero_historia:parcial": 1,
+    "numero_historia:vacio": 19
+   }
+  },
+  "extraccion_tolerante/pukara_aviso": {
+   "sin_resolver": 237,
+   "otro_error": 59,
+   "vacio": 71,
+   "correcto": 17,
+   "parcial": 8,
+   "otra_entidad": 6,
+   "campos": 398,
+   "por_campo": {
+    "apellidos:otra_entidad": 1,
+    "apellidos:otro_error": 5,
+    "apellidos:sin_resolver": 42,
+    "apellidos:vacio": 2,
+    "edad:correcto": 6,
+    "edad:otro_error": 7,
+    "edad:sin_resolver": 31,
+    "edad:vacio": 6,
+    "fecha_ingreso:correcto": 2,
+    "fecha_ingreso:otro_error": 5,
+    "fecha_ingreso:sin_resolver": 33,
+    "fecha_ingreso:vacio": 10,
+    "fecha_nacimiento:correcto": 1,
+    "fecha_nacimiento:otro_error": 6,
+    "fecha_nacimiento:sin_resolver": 36,
+    "fecha_nacimiento:vacio": 7,
+    "localidad:correcto": 2,
+    "localidad:otra_entidad": 2,
+    "localidad:otro_error": 3,
+    "localidad:sin_resolver": 29,
+    "localidad:vacio": 14,
+    "medico:correcto": 5,
+    "medico:parcial": 7,
+    "medico:sin_resolver": 29,
+    "medico:vacio": 9,
+    "nombre:correcto": 1,
+    "nombre:otra_entidad": 3,
+    "nombre:otro_error": 5,
+    "nombre:sin_resolver": 37,
+    "nombre:vacio": 2,
+    "numero_historia:otro_error": 28,
+    "numero_historia:parcial": 1,
+    "numero_historia:vacio": 21
+   }
+  },
+  "restos/resumen/pukara": {
+   "respuestas": 50,
+   "numero_inventado": 1
+  },
+  "restos/resumen/pukara_aviso": {
+   "respuestas": 50,
+   "sin_corchetes": 1,
+   "numero_inventado": 2,
+   "otro": 1
+  },
+  "restos/extraccion/pukara": {
+   "respuestas": 48,
+   "sin_corchetes": 33,
+   "numero_inventado": 7,
+   "otro": 1
+  },
+  "restos/extraccion/pukara_aviso": {
+   "respuestas": 48,
+   "sin_corchetes": 43,
+   "numero_inventado": 3,
+   "otro": 1
+  }
+ }
+}

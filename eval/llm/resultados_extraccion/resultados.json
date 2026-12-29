@@ -1,0 +1,260 @@
+{
+ "qwen4:latest": {
+  "documentos": 50,
+  "original/nombre_completo": {
+   "completo|acierto": 46,
+   "completo|parcial": 4
+  },
+  "original/sexo": {
+   "completo|acierto": 46,
+   "completo|error": 2
+  },
+  "original/edad": {
+   "completo|acierto": 50
+  },
+  "original/fecha_ingreso": {
+   "completo|acierto": 50
+  },
+  "original/localidad": {
+   "completo|acierto": 46,
+   "completo|error": 2,
+   "completo|parcial": 2
+  },
+  "original/hospital": {
+   "completo|acierto": 22,
+   "completo|parcial": 1,
+   "completo|error": 1
+  },
+  "original/medico": {
+   "completo|acierto": 50
+  },
+  "original/numero_historia": {
+   "completo|acierto": 50
+  },
+  "pukara/nombre_completo": {
+   "no|sin_respuesta": 50
+  },
+  "pukara/sexo": {
+   "completo|error": 9,
+   "completo|acierto": 17,
+   "no|sin_respuesta": 3,
+   "no|acierto": 15,
+   "no|error": 4
+  },
+  "pukara/edad": {
+   "no|sin_respuesta": 38,
+   "completo|acierto": 6,
+   "no|error": 3,
+   "parcial|sin_respuesta": 3
+  },
+  "pukara/fecha_ingreso": {
+   "no|sin_respuesta": 38,
+   "parcial|sin_respuesta": 12
+  },
+  "pukara/localidad": {
+   "no|sin_respuesta": 47,
+   "no|acierto": 2,
+   "parcial|sin_respuesta": 1
+  },
+  "pukara/hospital": {
+   "no|sin_respuesta": 22,
+   "no|error": 1,
+   "parcial|sin_respuesta": 1
+  },
+  "pukara/medico": {
+   "no|sin_respuesta": 44,
+   "no|error": 2,
+   "parcial|sin_respuesta": 3,
+   "completo|acierto": 1
+  },
+  "pukara/numero_historia": {
+   "no|sin_respuesta": 47,
+   "parcial|error": 1,
+   "no|error": 2
+  },
+  "pukara_informado/nombre_completo": {
+   "no|sin_respuesta": 50
+  },
+  "pukara_informado/sexo": {
+   "completo|acierto": 26,
+   "no|error": 5,
+   "no|acierto": 17
+  },
+  "pukara_informado/edad": {
+   "no|sin_respuesta": 37,
+   "completo|acierto": 6,
+   "no|error": 4,
+   "parcial|sin_respuesta": 3
+  },
+  "pukara_informado/fecha_ingreso": {
+   "no|sin_respuesta": 38,
+   "parcial|sin_respuesta": 12
+  },
+  "pukara_informado/localidad": {
+   "no|sin_respuesta": 47,
+   "no|acierto": 2,
+   "parcial|acierto": 1
+  },
+  "pukara_informado/hospital": {
+   "no|sin_respuesta": 21,
+   "no|error": 2,
+   "parcial|sin_respuesta": 1
+  },
+  "pukara_informado/medico": {
+   "no|sin_respuesta": 45,
+   "no|error": 1,
+   "parcial|parcial": 1,
+   "parcial|sin_respuesta": 2,
+   "completo|sin_respuesta": 1
+  },
+  "pukara_informado/numero_historia": {
+   "no|sin_respuesta": 46,
+   "parcial|sin_respuesta": 1,
+   "no|error": 3
+  }
+ },
+ "hdnh2006/salamandra-2b-instruct:latest": {
+  "documentos": 50,
+  "original/nombre_completo": {
+   "completo|parcial": 21,
+   "completo|acierto": 22,
+   "completo|error": 2,
+   "completo|sin_respuesta": 5
+  },
+  "original/sexo": {
+   "completo|error": 18,
+   "completo|sin_respuesta": 5,
+   "completo|acierto": 25
+  },
+  "original/edad": {
+   "completo|acierto": 43,
+   "completo|sin_respuesta": 5,
+   "completo|error": 2
+  },
+  "original/fecha_ingreso": {
+   "completo|error": 30,
+   "completo|acierto": 15,
+   "completo|sin_respuesta": 5
+  },
+  "original/localidad": {
+   "completo|acierto": 43,
+   "completo|sin_respuesta": 6,
+   "completo|parcial": 1
+  },
+  "original/hospital": {
+   "completo|acierto": 20,
+   "completo|sin_respuesta": 3,
+   "completo|parcial": 1
+  },
+  "original/medico": {
+   "completo|acierto": 43,
+   "completo|sin_respuesta": 7
+  },
+  "original/numero_historia": {
+   "completo|error": 33,
+   "completo|parcial": 1,
+   "completo|acierto": 5,
+   "completo|sin_respuesta": 11
+  },
+  "pukara/nombre_completo": {
+   "no|sin_respuesta": 31,
+   "no|error": 19
+  },
+  "pukara/sexo": {
+   "completo|error": 14,
+   "no|error": 3,
+   "no|acierto": 6,
+   "completo|sin_respuesta": 8,
+   "no|sin_respuesta": 13,
+   "completo|acierto": 4
+  },
+  "pukara/edad": {
+   "no|error": 21,
+   "completo|acierto": 5,
+   "no|sin_respuesta": 19,
+   "parcial|error": 3,
+   "completo|sin_respuesta": 1,
+   "no|acierto": 1
+  },
+  "pukara/fecha_ingreso": {
+   "no|sin_respuesta": 28,
+   "parcial|error": 3,
+   "no|error": 10,
+   "parcial|sin_respuesta": 9
+  },
+  "pukara/localidad": {
+   "no|error": 8,
+   "no|sin_respuesta": 38,
+   "no|acierto": 3,
+   "parcial|sin_respuesta": 1
+  },
+  "pukara/hospital": {
+   "no|error": 2,
+   "no|sin_respuesta": 21,
+   "parcial|sin_respuesta": 1
+  },
+  "pukara/medico": {
+   "no|sin_respuesta": 30,
+   "no|error": 16,
+   "parcial|parcial": 1,
+   "parcial|error": 1,
+   "completo|acierto": 1,
+   "parcial|sin_respuesta": 1
+  },
+  "pukara/numero_historia": {
+   "no|error": 26,
+   "no|sin_respuesta": 23,
+   "parcial|error": 1
+  },
+  "pukara_informado/nombre_completo": {
+   "no|sin_respuesta": 39,
+   "no|error": 11
+  },
+  "pukara_informado/sexo": {
+   "completo|error": 14,
+   "no|error": 3,
+   "no|acierto": 11,
+   "completo|sin_respuesta": 11,
+   "no|sin_respuesta": 8,
+   "completo|acierto": 1
+  },
+  "pukara_informado/edad": {
+   "no|error": 21,
+   "completo|acierto": 3,
+   "no|sin_respuesta": 20,
+   "parcial|error": 3,
+   "completo|sin_respuesta": 1,
+   "completo|error": 2
+  },
+  "pukara_informado/fecha_ingreso": {
+   "no|sin_respuesta": 30,
+   "parcial|sin_respuesta": 11,
+   "no|error": 8,
+   "parcial|error": 1
+  },
+  "pukara_informado/localidad": {
+   "no|error": 7,
+   "no|sin_respuesta": 40,
+   "parcial|error": 1,
+   "no|acierto": 2
+  },
+  "pukara_informado/hospital": {
+   "no|sin_respuesta": 22,
+   "parcial|sin_respuesta": 1,
+   "no|error": 1
+  },
+  "pukara_informado/medico": {
+   "no|sin_respuesta": 36,
+   "no|error": 10,
+   "parcial|parcial": 1,
+   "parcial|error": 1,
+   "completo|acierto": 1,
+   "parcial|sin_respuesta": 1
+  },
+  "pukara_informado/numero_historia": {
+   "no|sin_respuesta": 28,
+   "no|error": 21,
+   "parcial|error": 1
+  }
+ }
+}

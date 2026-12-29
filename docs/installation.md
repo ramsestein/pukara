@@ -50,7 +50,7 @@
 
    Set `REMOTE_URL` (the server URL), the same `ENCRYPTION_SECRET` as the
    server, and `AUTH_USER` / `AUTH_PASSWORD`. `OLLAMA_MODEL` and `BERT_MODEL`
-   must also match the server (they are part of the credential-encryption key).
+   must also match the server (they are compared inside the encrypted request).
 
 3. Download the BERT model. If Hugging Face requires authentication for your
    access, first log in:

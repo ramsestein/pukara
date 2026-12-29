@@ -1,0 +1,1028 @@
+{
+  "script": "eval/original_classes.py",
+  "generated": "2026-12-29T03:37:09.689409+00:00",
+  "code_revision": "6c9b09cadf7781edcdec848d063940a55ff3a8c4",
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39",
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "tokenizers": "0.23.3",
+    "numpy": "2.4.6",
+    "presidio-analyzer": "2.2.365",
+    "spacy": "3.8.18"
+  },
+  "dirty": false,
+  "model": {
+    "repo": "BSC-NLP4BIA/bsc-bio-ehr-es-carmen-anon",
+    "revision": "83db1112c37c7ef527a9ba6d6b4d1be18b4bca9b",
+    "weights_sha256": "a8b2976c284b72db42adf97df8d5a1609ca477f3abdae71a5d201d4d3ff89acd"
+  },
+  "documents": 250,
+  "totals": {
+    "combined": {
+      "annotations": 5661,
+      "neutralized": 5292,
+      "full": 4786
+    },
+    "presidio": {
+      "annotations": 5661,
+      "neutralized": 3184,
+      "full": 2826
+    },
+    "presidio_es": {
+      "annotations": 5661,
+      "neutralized": 3529,
+      "full": 3159
+    }
+  },
+  "classes": {
+    "CALLE": {
+      "unified": "LOCATION",
+      "support": 413,
+      "documents": 249,
+      "combined": {
+        "neutralized": 412,
+        "neutralized_rate": 0.9976,
+        "neutralized_ci95": [
+          0.9927,
+          1.0
+        ],
+        "full": 360,
+        "full_rate": 0.8717,
+        "full_ci95": [
+          0.8402,
+          0.9024
+        ]
+      },
+      "presidio": {
+        "neutralized": 333,
+        "neutralized_rate": 0.8063,
+        "neutralized_ci95": [
+          0.7718,
+          0.843
+        ],
+        "full": 16,
+        "full_rate": 0.0387,
+        "full_ci95": [
+          0.02,
+          0.0585
+        ]
+      },
+      "presidio_es": {
+        "neutralized": 341,
+        "neutralized_rate": 0.8257,
+        "neutralized_ci95": [
+          0.7893,
+          0.8624
+        ],
+        "full": 19,
+        "full_rate": 0.046,
+        "full_ci95": [
+          0.027,
+          0.0678
+        ]
+      }
+    },
+    "CENTRO_SALUD": {
+      "unified": "HOSPITAL",
+      "support": 6,
+      "documents": 6,
+      "combined": {
+        "neutralized": 6,
+        "neutralized_rate": 1.0,
+        "neutralized_ci95": [
+          1.0,
+          1.0
+        ],
+        "full": 6,
+        "full_rate": 1.0,
+        "full_ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "presidio": {
+        "neutralized": 5,
+        "neutralized_rate": 0.8333,
+        "neutralized_ci95": [
+          0.5,
+          1.0
+        ],
+        "full": 4,
+        "full_rate": 0.6667,
+        "full_ci95": [
+          0.3333,
+          1.0
+        ]
+      },
+      "presidio_es": {
+        "neutralized": 6,
+        "neutralized_rate": 1.0,
+        "neutralized_ci95": [
+          1.0,
+          1.0
+        ],
+        "full": 5,
+        "full_rate": 0.8333,
+        "full_ci95": [
+          0.5,
+          1.0
+        ]
+      }
+    },
+    "CORREO_ELECTRONICO": {
+      "unified": "EMAIL",
+      "support": 249,
+      "documents": 234,
+      "combined": {
+        "neutralized": 249,
+        "neutralized_rate": 1.0,
+        "neutralized_ci95": [
+          1.0,
+          1.0
+        ],
+        "full": 248,
+        "full_rate": 0.996,
+        "full_ci95": [
+          0.9841,
+          1.0
+        ]
+      },
+      "presidio": {
+        "neutralized": 248,
+        "neutralized_rate": 0.996,
+        "neutralized_ci95": [
+          0.9841,
+          1.0
+        ],
+        "full": 247,
+        "full_rate": 0.992,
+        "full_ci95": [
+          0.9799,
+          1.0
+        ]
+      },
+      "presidio_es": {
+        "neutralized": 248,
+        "neutralized_rate": 0.996,
+        "neutralized_ci95": [
+          0.9841,
+          1.0
+        ],
+        "full": 247,
+        "full_rate": 0.992,
+        "full_ci95": [
+          0.9799,
+          1.0
+        ]
+      }
+    },
+    "EDAD_SUJETO_ASISTENCIA": {
+      "unified": "AGE",
+      "support": 518,
+      "documents": 249,
+      "combined": {
+        "neutralized": 486,
+        "neutralized_rate": 0.9382,
+        "neutralized_ci95": [
+          0.9165,
+          0.9588
+        ],
+        "full": 480,
+        "full_rate": 0.9266,
+        "full_ci95": [
+          0.9019,
+          0.9482
+        ]
+      },
+      "presidio": {
+        "neutralized": 2,
+        "neutralized_rate": 0.0039,
+        "neutralized_ci95": [
+          0.0,
+          0.0097
+        ],
+        "full": 0,
+        "full_rate": 0.0,
+        "full_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "presidio_es": {
+        "neutralized": 46,
+        "neutralized_rate": 0.0888,
+        "neutralized_ci95": [
+          0.0667,
+          0.1131
+        ],
+        "full": 42,
+        "full_rate": 0.0811,
+        "full_ci95": [
+          0.0598,
+          0.1038
+        ]
+      }
+    },
+    "FAMILIARES_SUJETO_ASISTENCIA": {
+      "unified": "FAMILY",
+      "support": 81,
+      "documents": 38,
+      "combined": {
+        "neutralized": 72,
+        "neutralized_rate": 0.8889,
+        "neutralized_ci95": [
+          0.8108,
+          0.9512
+        ],
+        "full": 62,
+        "full_rate": 0.7654,
+        "full_ci95": [
+          0.6719,
+          0.8696
+        ]
+      },
+      "presidio": {
+        "neutralized": 4,
+        "neutralized_rate": 0.0494,
+        "neutralized_ci95": [
+          0.0,
+          0.12
+        ],
+        "full": 4,
+        "full_rate": 0.0494,
+        "full_ci95": [
+          0.0,
+          0.12
+        ]
+      },
+      "presidio_es": {
+        "neutralized": 5,
+        "neutralized_rate": 0.0617,
+        "neutralized_ci95": [
+          0.0119,
+          0.1406
+        ],
+        "full": 5,
+        "full_rate": 0.0617,
+        "full_ci95": [
+          0.0119,
+          0.1406
+        ]
+      }
+    },
+    "FECHAS": {
+      "unified": "DATE",
+      "support": 611,
+      "documents": 250,
+      "combined": {
+        "neutralized": 611,
+        "neutralized_rate": 1.0,
+        "neutralized_ci95": [
+          1.0,
+          1.0
+        ],
+        "full": 542,
+        "full_rate": 0.8871,
+        "full_ci95": [
+          0.846,
+          0.9252
+        ]
+      },
+      "presidio": {
+        "neutralized": 507,
+        "neutralized_rate": 0.8298,
+        "neutralized_ci95": [
+          0.7788,
+          0.8807
+        ],
+        "full": 506,
+        "full_rate": 0.8282,
+        "full_ci95": [
+          0.7783,
+          0.8783
+        ]
+      },
+      "presidio_es": {
+        "neutralized": 508,
+        "neutralized_rate": 0.8314,
+        "neutralized_ci95": [
+          0.781,
+          0.8808
+        ],
+        "full": 506,
+        "full_rate": 0.8282,
+        "full_ci95": [
+          0.7783,
+          0.8783
+        ]
+      }
+    },
+    "HOSPITAL": {
+      "unified": "HOSPITAL",
+      "support": 130,
+      "documents": 121,
+      "combined": {
+        "neutralized": 129,
+        "neutralized_rate": 0.9923,
+        "neutralized_ci95": [
+          0.9758,
+          1.0
+        ],
+        "full": 118,
+        "full_rate": 0.9077,
+        "full_ci95": [
+          0.8561,
+          0.9542
+        ]
+      },
+      "presidio": {
+        "neutralized": 98,
+        "neutralized_rate": 0.7538,
+        "neutralized_ci95": [
+          0.6842,
+          0.8217
+        ],
+        "full": 91,
+        "full_rate": 0.7,
+        "full_ci95": [
+          0.625,
+          0.7752
+        ]
+      },
+      "presidio_es": {
+        "neutralized": 118,
+        "neutralized_rate": 0.9077,
+        "neutralized_ci95": [
+          0.8538,
+          0.9528
+        ],
+        "full": 112,
+        "full_rate": 0.8615,
+        "full_ci95": [
+          0.7984,
+          0.9147
+        ]
+      }
+    },
+    "ID_ASEGURAMIENTO": {
+      "unified": "ID",
+      "support": 198,
+      "documents": 198,
+      "combined": {
+        "neutralized": 198,
+        "neutralized_rate": 1.0,
+        "neutralized_ci95": [
+          1.0,
+          1.0
+        ],
+        "full": 1,
+        "full_rate": 0.0051,
+        "full_ci95": [
+          0.0,
+          0.0152
+        ]
+      },
+      "presidio": {
+        "neutralized": 22,
+        "neutralized_rate": 0.1111,
+        "neutralized_ci95": [
+          0.0707,
+          0.1566
+        ],
+        "full": 12,
+        "full_rate": 0.0606,
+        "full_ci95": [
+          0.0303,
+          0.096
+        ]
+      },
+      "presidio_es": {
+        "neutralized": 41,
+        "neutralized_rate": 0.2071,
+        "neutralized_ci95": [
+          0.1515,
+          0.2677
+        ],
+        "full": 28,
+        "full_rate": 0.1414,
+        "full_ci95": [
+          0.0909,
+          0.1919
+        ]
+      }
+    },
+    "ID_CONTACTO_ASISTENCIAL": {
+      "unified": "ID",
+      "support": 39,
+      "documents": 39,
+      "combined": {
+        "neutralized": 37,
+        "neutralized_rate": 0.9487,
+        "neutralized_ci95": [
+          0.8718,
+          1.0
+        ],
+        "full": 37,
+        "full_rate": 0.9487,
+        "full_ci95": [
+          0.8718,
+          1.0
+        ]
+      },
+      "presidio": {
+        "neutralized": 5,
+        "neutralized_rate": 0.1282,
+        "neutralized_ci95": [
+          0.0256,
+          0.2308
+        ],
+        "full": 5,
+        "full_rate": 0.1282,
+        "full_ci95": [
+          0.0256,
+          0.2308
+        ]
+      },
+      "presidio_es": {
+        "neutralized": 5,
+        "neutralized_rate": 0.1282,
+        "neutralized_ci95": [
+          0.0256,
+          0.2564
+        ],
+        "full": 5,
+        "full_rate": 0.1282,
+        "full_ci95": [
+          0.0256,
+          0.2564
+        ]
+      }
+    },
+    "ID_SUJETO_ASISTENCIA": {
+      "unified": "ID",
+      "support": 283,
+      "documents": 249,
+      "combined": {
+        "neutralized": 282,
+        "neutralized_rate": 0.9965,
+        "neutralized_ci95": [
+          0.9892,
+          1.0
+        ],
+        "full": 276,
+        "full_rate": 0.9753,
+        "full_ci95": [
+          0.9574,
+          0.9928
+        ]
+      },
+      "presidio": {
+        "neutralized": 9,
+        "neutralized_rate": 0.0318,
+        "neutralized_ci95": [
+          0.0108,
+          0.0571
+        ],
+        "full": 9,
+        "full_rate": 0.0318,
+        "full_ci95": [
+          0.0108,
+          0.0571
+        ]
+      },
+      "presidio_es": {
+        "neutralized": 11,
+        "neutralized_rate": 0.0389,
+        "neutralized_ci95": [
+          0.0174,
+          0.0679
+        ],
+        "full": 10,
+        "full_rate": 0.0353,
+        "full_ci95": [
+          0.014,
+          0.0632
+        ]
+      }
+    },
+    "ID_TITULACION_PERSONAL_SANITARIO": {
+      "unified": "ID",
+      "support": 234,
+      "documents": 234,
+      "combined": {
+        "neutralized": 234,
+        "neutralized_rate": 1.0,
+        "neutralized_ci95": [
+          1.0,
+          1.0
+        ],
+        "full": 232,
+        "full_rate": 0.9915,
+        "full_ci95": [
+          0.9786,
+          1.0
+        ]
+      },
+      "presidio": {
+        "neutralized": 30,
+        "neutralized_rate": 0.1282,
+        "neutralized_ci95": [
+          0.0855,
+          0.1667
+        ],
+        "full": 29,
+        "full_rate": 0.1239,
+        "full_ci95": [
+          0.0812,
+          0.1624
+        ]
+      },
+      "presidio_es": {
+        "neutralized": 149,
+        "neutralized_rate": 0.6368,
+        "neutralized_ci95": [
+          0.5769,
+          0.7009
+        ],
+        "full": 149,
+        "full_rate": 0.6368,
+        "full_ci95": [
+          0.5769,
+          0.7009
+        ]
+      }
+    },
+    "INSTITUCION": {
+      "unified": "ORGANIZATION",
+      "support": 67,
+      "documents": 35,
+      "combined": {
+        "neutralized": 45,
+        "neutralized_rate": 0.6716,
+        "neutralized_ci95": [
+          0.5455,
+          0.8302
+        ],
+        "full": 23,
+        "full_rate": 0.3433,
+        "full_ci95": [
+          0.2195,
+          0.5094
+        ]
+      },
+      "presidio": {
+        "neutralized": 29,
+        "neutralized_rate": 0.4328,
+        "neutralized_ci95": [
+          0.2759,
+          0.5714
+        ],
+        "full": 26,
+        "full_rate": 0.3881,
+        "full_ci95": [
+          0.2273,
+          0.5281
+        ]
+      },
+      "presidio_es": {
+        "neutralized": 59,
+        "neutralized_rate": 0.8806,
+        "neutralized_ci95": [
+          0.7869,
+          0.9565
+        ],
+        "full": 54,
+        "full_rate": 0.806,
+        "full_ci95": [
+          0.6984,
+          0.8904
+        ]
+      }
+    },
+    "NOMBRE_PERSONAL_SANITARIO": {
+      "unified": "NAME",
+      "support": 501,
+      "documents": 250,
+      "combined": {
+        "neutralized": 500,
+        "neutralized_rate": 0.998,
+        "neutralized_ci95": [
+          0.994,
+          1.0
+        ],
+        "full": 432,
+        "full_rate": 0.8623,
+        "full_ci95": [
+          0.825,
+          0.8944
+        ]
+      },
+      "presidio": {
+        "neutralized": 491,
+        "neutralized_rate": 0.98,
+        "neutralized_ci95": [
+          0.9621,
+          0.992
+        ],
+        "full": 483,
+        "full_rate": 0.9641,
+        "full_ci95": [
+          0.944,
+          0.9801
+        ]
+      },
+      "presidio_es": {
+        "neutralized": 493,
+        "neutralized_rate": 0.984,
+        "neutralized_ci95": [
+          0.9681,
+          0.996
+        ],
+        "full": 485,
+        "full_rate": 0.9681,
+        "full_ci95": [
+          0.9482,
+          0.984
+        ]
+      }
+    },
+    "NOMBRE_SUJETO_ASISTENCIA": {
+      "unified": "NAME",
+      "support": 502,
+      "documents": 250,
+      "combined": {
+        "neutralized": 502,
+        "neutralized_rate": 1.0,
+        "neutralized_ci95": [
+          1.0,
+          1.0
+        ],
+        "full": 482,
+        "full_rate": 0.9602,
+        "full_ci95": [
+          0.944,
+          0.9761
+        ]
+      },
+      "presidio": {
+        "neutralized": 474,
+        "neutralized_rate": 0.9442,
+        "neutralized_ci95": [
+          0.9223,
+          0.964
+        ],
+        "full": 472,
+        "full_rate": 0.9402,
+        "full_ci95": [
+          0.9183,
+          0.9602
+        ]
+      },
+      "presidio_es": {
+        "neutralized": 476,
+        "neutralized_rate": 0.9482,
+        "neutralized_ci95": [
+          0.9281,
+          0.9661
+        ],
+        "full": 474,
+        "full_rate": 0.9442,
+        "full_ci95": [
+          0.9243,
+          0.964
+        ]
+      }
+    },
+    "NUMERO_FAX": {
+      "unified": "PHONE",
+      "support": 7,
+      "documents": 7,
+      "combined": {
+        "neutralized": 7,
+        "neutralized_rate": 1.0,
+        "neutralized_ci95": [
+          1.0,
+          1.0
+        ],
+        "full": 7,
+        "full_rate": 1.0,
+        "full_ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "presidio": {
+        "neutralized": 1,
+        "neutralized_rate": 0.1429,
+        "neutralized_ci95": [
+          0.0,
+          0.4286
+        ],
+        "full": 1,
+        "full_rate": 0.1429,
+        "full_ci95": [
+          0.0,
+          0.4286
+        ]
+      },
+      "presidio_es": {
+        "neutralized": 7,
+        "neutralized_rate": 1.0,
+        "neutralized_ci95": [
+          1.0,
+          1.0
+        ],
+        "full": 7,
+        "full_rate": 1.0,
+        "full_ci95": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "NUMERO_TELEFONO": {
+      "unified": "PHONE",
+      "support": 26,
+      "documents": 25,
+      "combined": {
+        "neutralized": 26,
+        "neutralized_rate": 1.0,
+        "neutralized_ci95": [
+          1.0,
+          1.0
+        ],
+        "full": 26,
+        "full_rate": 1.0,
+        "full_ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "presidio": {
+        "neutralized": 1,
+        "neutralized_rate": 0.0385,
+        "neutralized_ci95": [
+          0.0,
+          0.12
+        ],
+        "full": 1,
+        "full_rate": 0.0385,
+        "full_ci95": [
+          0.0,
+          0.12
+        ]
+      },
+      "presidio_es": {
+        "neutralized": 25,
+        "neutralized_rate": 0.9615,
+        "neutralized_ci95": [
+          0.8929,
+          1.0
+        ],
+        "full": 25,
+        "full_rate": 0.9615,
+        "full_ci95": [
+          0.8929,
+          1.0
+        ]
+      }
+    },
+    "OTROS_SUJETO_ASISTENCIA": {
+      "unified": "OTHER",
+      "support": 7,
+      "documents": 7,
+      "combined": {
+        "neutralized": 5,
+        "neutralized_rate": 0.7143,
+        "neutralized_ci95": [
+          0.4286,
+          1.0
+        ],
+        "full": 4,
+        "full_rate": 0.5714,
+        "full_ci95": [
+          0.2857,
+          0.8571
+        ]
+      },
+      "presidio": {
+        "neutralized": 0,
+        "neutralized_rate": 0.0,
+        "neutralized_ci95": [
+          0.0,
+          0.0
+        ],
+        "full": 0,
+        "full_rate": 0.0,
+        "full_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "presidio_es": {
+        "neutralized": 0,
+        "neutralized_rate": 0.0,
+        "neutralized_ci95": [
+          0.0,
+          0.0
+        ],
+        "full": 0,
+        "full_rate": 0.0,
+        "full_ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "PAIS": {
+      "unified": "LOCATION",
+      "support": 363,
+      "documents": 249,
+      "combined": {
+        "neutralized": 353,
+        "neutralized_rate": 0.9725,
+        "neutralized_ci95": [
+          0.9202,
+          1.0
+        ],
+        "full": 353,
+        "full_rate": 0.9725,
+        "full_ci95": [
+          0.9202,
+          1.0
+        ]
+      },
+      "presidio": {
+        "neutralized": 356,
+        "neutralized_rate": 0.9807,
+        "neutralized_ci95": [
+          0.9661,
+          0.994
+        ],
+        "full": 356,
+        "full_rate": 0.9807,
+        "full_ci95": [
+          0.9661,
+          0.994
+        ]
+      },
+      "presidio_es": {
+        "neutralized": 358,
+        "neutralized_rate": 0.9862,
+        "neutralized_ci95": [
+          0.9746,
+          0.9971
+        ],
+        "full": 358,
+        "full_rate": 0.9862,
+        "full_ci95": [
+          0.9746,
+          0.9971
+        ]
+      }
+    },
+    "PROFESION": {
+      "unified": "PROFESSION",
+      "support": 9,
+      "documents": 8,
+      "combined": {
+        "neutralized": 9,
+        "neutralized_rate": 1.0,
+        "neutralized_ci95": [
+          1.0,
+          1.0
+        ],
+        "full": 9,
+        "full_rate": 1.0,
+        "full_ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "presidio": {
+        "neutralized": 0,
+        "neutralized_rate": 0.0,
+        "neutralized_ci95": [
+          0.0,
+          0.0
+        ],
+        "full": 0,
+        "full_rate": 0.0,
+        "full_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "presidio_es": {
+        "neutralized": 0,
+        "neutralized_rate": 0.0,
+        "neutralized_ci95": [
+          0.0,
+          0.0
+        ],
+        "full": 0,
+        "full_rate": 0.0,
+        "full_ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "SEXO_SUJETO_ASISTENCIA": {
+      "unified": "SEX",
+      "support": 461,
+      "documents": 247,
+      "combined": {
+        "neutralized": 329,
+        "neutralized_rate": 0.7137,
+        "neutralized_ci95": [
+          0.676,
+          0.7495
+        ],
+        "full": 328,
+        "full_rate": 0.7115,
+        "full_ci95": [
+          0.6746,
+          0.7478
+        ]
+      },
+      "presidio": {
+        "neutralized": 32,
+        "neutralized_rate": 0.0694,
+        "neutralized_ci95": [
+          0.0477,
+          0.0923
+        ],
+        "full": 32,
+        "full_rate": 0.0694,
+        "full_ci95": [
+          0.0477,
+          0.0923
+        ]
+      },
+      "presidio_es": {
+        "neutralized": 90,
+        "neutralized_rate": 0.1952,
+        "neutralized_ci95": [
+          0.1595,
+          0.2323
+        ],
+        "full": 90,
+        "full_rate": 0.1952,
+        "full_ci95": [
+          0.1595,
+          0.2323
+        ]
+      }
+    },
+    "TERRITORIO": {
+      "unified": "LOCATION",
+      "support": 956,
+      "documents": 250,
+      "combined": {
+        "neutralized": 800,
+        "neutralized_rate": 0.8368,
+        "neutralized_ci95": [
+          0.8151,
+          0.8592
+        ],
+        "full": 760,
+        "full_rate": 0.795,
+        "full_ci95": [
+          0.7732,
+          0.8183
+        ]
+      },
+      "presidio": {
+        "neutralized": 537,
+        "neutralized_rate": 0.5617,
+        "neutralized_ci95": [
+          0.5428,
+          0.5797
+        ],
+        "full": 532,
+        "full_rate": 0.5565,
+        "full_ci95": [
+          0.5374,
+          0.5746
+        ]
+      },
+      "presidio_es": {
+        "neutralized": 543,
+        "neutralized_rate": 0.568,
+        "neutralized_ci95": [
+          0.5481,
+          0.5859
+        ],
+        "full": 538,
+        "full_rate": 0.5628,
+        "full_ci95": [
+          0.5431,
+          0.5815
+        ]
+      }
+    }
+  }
+}

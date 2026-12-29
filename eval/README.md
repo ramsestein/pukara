@@ -27,6 +27,9 @@ make eval-regex    # regex-only ablation (no model needed)
 | Script | Purpose |
 |---|---|
 | `eval/meddocan.py` | MEDDOCAN dev+test intrinsic eval: word/span P/R/F1, per-class, PHI neutralization (label-agnostic), document leakage, bootstrap CI |
+| `eval/original_classes.py` | MEDDOCAN test by original annotation class (label-agnostic), Pukara and both Presidio configurations |
+| `eval/revision.py` | Peer-review analyses on MEDDOCAN test: residual fragments, document regions, BERT windows |
+| `eval/llm/` | Paired experiment and recovery test with real LLMs ([README](llm/README.md)) |
 | `eval/promptbench.py` | Synthetic prompt benchmark (gold by construction, 5,000 prompts): span F1, coreference consistency, collisions |
 | `eval/utility.py` | Round-trip exactness and placeholder robustness under deterministic perturbations |
 | `eval/cost.py` | Anonymization/encryption latency and client memory; declares hardware |
@@ -42,9 +45,6 @@ make eval-regex    # regex-only ablation (no model needed)
   and would need span de-duplication in `src/anonymizer.py` if kept.
 - **Word-level tokenization**: current word-level metric uses whitespace
   tokens; the official MEDDOCAN tokenizer/evaluator is pending.
-- **Presidio baseline is intentionally dropped**: it is not aligned with the
-  MEDDOCAN annotation guidelines and performed poorly on CARMEN-I
-  (see `ramsestein/presidio_carmen`); it would not be a meaningful baseline.
 - **Span-level official evaluator**: strict/relaxed implemented here; alignment
   with the official MEDDOCAN evaluator is pending.
 

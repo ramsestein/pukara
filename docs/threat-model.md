@@ -85,7 +85,8 @@ Abbreviations: `test_secure.py` (S), `test_proxy.py` (P), `test_anonymizer.py`
 
 | Threat | Mitigation | Test | Residual risk |
 |---|---|---|---|
-| Spoofing (foreign web page) | Reject non-local `Origin` (CORS) | `L::test_foreign_origin` | DNS rebinding against `localhost` hostnames |
+| Spoofing (foreign web page, DNS rebinding) | Reject non-local `Origin` and `Host` | `L::test_foreign_origin`, `test_fail_closed_routes.py::test_foreign_host_rejected` | Local processes are not authenticated |
+| Information disclosure (unsupported route) | Deny any route that is not explicitly supported, before encryption | `test_fail_closed_routes.py` | — |
 | Tampering (model management) | Deny management routes | `L::test_is_management_path` | Local processes are trusted |
 | Information disclosure (model unavailable or unsupported payload) | Block inference before forwarding; text-only chat, generate and embeddings | `test_privacy.py` | Detector recall remains below 1 |
 | Information disclosure (streaming) | Force `stream=false`, single chunk | `L::test_*_anonymized` | Documented limitation (see `docs/client.md`) |

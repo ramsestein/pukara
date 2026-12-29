@@ -4,6 +4,53 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project
 adheres to [Semantic Versioning](https://semver.org/).
 
+## [1.2.2] - 2026-12-29
+
+### Security
+
+- **The local endpoint could forward text that was not pseudonymised.** Requests
+  whose path did not match a supported inference route exactly (trailing slash,
+  query string, or an API Pukara does not implement, such as `/v1/responses`)
+  were encrypted and sent to the proxy without passing through the detector, and
+  `/api/show` forwarded any body. The text was decrypted at the proxy; in
+  strict-default deployments only `/api/show` bodies reached Ollama. The
+  endpoint now denies every other route with 404 `privacy_unsupported_route`
+  before encryption and validates `/api/show`. Affects 1.2.0 and 1.2.1.
+- The local endpoint rejects non-local `Host` headers (DNS rebinding).
+
+### Added
+
+- `eval/revision.py`: residual fragments, document regions and results by
+  number of BERT windows.
+- `eval/original_classes.py`: results by original MEDDOCAN class for Pukara and
+  both Presidio configurations, planned in the protocol and missing until now.
+
+- `eval/llm/`: paired experiment with two local LLMs through the complete path,
+  recovery test and blinded review, with protocols, scripts and responses.
+
+### Fixed
+
+- The local endpoint answers 502 when the remote proxy is unreachable or its
+  reply fails verification (previously the connection was closed without a
+  response).
+- Restoration keeps the asterisks around a placeholder (`**Ana Ruiz**` in the
+  original text, or bold added by the model); they were removed before.
+- The desktop client shows the installed version in its title.
+- Presidio baseline: `NRP` (nationality, religious or political group) maps to
+  `OTHER`, not `ID`. No published figure changes: Presidio emits no `NRP` on
+  MEDDOCAN `test`.
+- `eval/PROTOCOL.md` no longer claims a validation against the official MEDDOCAN
+  evaluator, which was not done (section 9).
+- Documentation: forward-secrecy properties of HPKE and Noise-NK; run history of
+  MEDDOCAN `test`; SHA-256 of the BERT weights in the 1.2.0 entry.
+
+### Known limitations
+
+- An `s` directly after a placeholder is treated as a suffix added by the model
+  and removed, so a partly detected `Torres` is restored as `Torre`.
+- Model outputs obtained through Pukara can state a wrong sex or age
+  (`eval/llm/README.md`).
+
 ## [1.2.1] - 2026-11-05
 
 ### Fixed
@@ -71,7 +118,7 @@ adheres to [Semantic Versioning](https://semver.org/).
   routes.
 - Pin the BERT model: repo `BSC-NLP4BIA/bsc-bio-ehr-es-carmen-anon`, revision
   `83db1112c37c7ef527a9ba6d6b4d1be18b4bca9b`, weights SHA-256
-  `883c7c2c63d01da8af3ea12a8b22237f2896b0ce`.
+  `a8b2976c284b72db42adf97df8d5a1609ca477f3abdae71a5d201d4d3ff89acd`.
 
 ### Added
 
