@@ -43,10 +43,11 @@ modelo CARMEN, además, no tiene clase de paciente: emite los nombres de pacient
 como `NOMBRE_PERSONAL_SANITARIO`, por lo que la fusión evita penalizar una
 predicción correcta por una etiqueta de rol que el anonimizador ignora.
 
-**Desglose por subclase (corregido el 28-12-2026, ver §9):** este protocolo
-preveía publicar también los resultados de `NOMBRE_PERSONAL_SANITARIO` y
-`NOMBRE_SUJETO_ASISTENCIA` por separado, en un campo `per_class_original`. Ese
-desglose no se implementó: los resultados solo contienen el agregado `NAME`.
+**Desglose por clase original (corregido el 28-12-2026, ver §9):** este
+protocolo preveía publicar también los resultados de `NOMBRE_PERSONAL_SANITARIO`
+y `NOMBRE_SUJETO_ASISTENCIA` por separado, en un campo `per_class_original` de
+`meddocan.json`. No se incluyó en la v1.2.1. Desde la v1.2.2 lo calcula
+`eval/original_classes.py` para todas las clases originales y para Presidio.
 
 ## 3. Métricas (definiciones exactas)
 
@@ -295,8 +296,11 @@ resultados archivados en `eval/results/archive_2026-09/README.md`.
 Durante la revisión por pares se encontraron tres afirmaciones incorrectas. No
 cambia ninguna cifra publicada.
 
-- **§2, `per_class_original`:** el desglose de `NAME` por subclase original
-  estaba previsto y no se implementó.
+- **§2, `per_class_original`:** el desglose por clase original estaba previsto y
+  faltaba. Se añade en `eval/original_classes.py`, calculado durante la revisión
+  por pares, después de conocer los resultados agregados. Solo incluye medidas
+  sin etiqueta (neutralización y retirada completa), porque el detector predice
+  clases unificadas y no permite calcular precisión ni F1 por clase original.
 - **§3.2, `eval/official_check.py`:** la validación contra el evaluador oficial
   de MEDDOCAN estaba prevista y no se hizo. El script nunca existió en el
   repositorio.

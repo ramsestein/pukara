@@ -22,6 +22,8 @@ adheres to [Semantic Versioning](https://semver.org/).
 
 - `eval/revision.py`: residual fragments, document regions and results by
   number of BERT windows.
+- `eval/original_classes.py`: results by original MEDDOCAN class for Pukara and
+  both Presidio configurations, planned in the protocol and missing until now.
 
 ### Fixed
 
@@ -34,7 +36,7 @@ adheres to [Semantic Versioning](https://semver.org/).
   `OTHER`, not `ID`. No published figure changes: Presidio emits no `NRP` on
   MEDDOCAN `test`.
 - `eval/PROTOCOL.md` no longer claims a validation against the official MEDDOCAN
-  evaluator or a `per_class_original` breakdown; neither was done (section 9).
+  evaluator, which was not done (section 9).
 - Documentation: forward-secrecy properties of HPKE and Noise-NK; run history of
   MEDDOCAN `test`; SHA-256 of the BERT weights in the 1.2.0 entry.
 

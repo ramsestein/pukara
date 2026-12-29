@@ -27,6 +27,7 @@ make eval-regex    # regex-only ablation (no model needed)
 | Script | Purpose |
 |---|---|
 | `eval/meddocan.py` | MEDDOCAN dev+test intrinsic eval: word/span P/R/F1, per-class, PHI neutralization (label-agnostic), document leakage, bootstrap CI |
+| `eval/original_classes.py` | MEDDOCAN test by original annotation class (label-agnostic), Pukara and both Presidio configurations |
 | `eval/promptbench.py` | Synthetic prompt benchmark (gold by construction, 5,000 prompts): span F1, coreference consistency, collisions |
 | `eval/utility.py` | Round-trip exactness and placeholder robustness under deterministic perturbations |
 | `eval/cost.py` | Anonymization/encryption latency and client memory; declares hardware |
