@@ -42,9 +42,6 @@ make eval-regex    # regex-only ablation (no model needed)
   and would need span de-duplication in `src/anonymizer.py` if kept.
 - **Word-level tokenization**: current word-level metric uses whitespace
   tokens; the official MEDDOCAN tokenizer/evaluator is pending.
-- **Presidio baseline is intentionally dropped**: it is not aligned with the
-  MEDDOCAN annotation guidelines and performed poorly on CARMEN-I
-  (see `ramsestein/presidio_carmen`); it would not be a meaningful baseline.
 - **Span-level official evaluator**: strict/relaxed implemented here; alignment
   with the official MEDDOCAN evaluator is pending.
 

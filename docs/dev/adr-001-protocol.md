@@ -78,14 +78,16 @@ Protocol **v2**, pre-shared key (PSK), built only on `cryptography`
 
 | Property | PSK-v2 (this ADR) | HPKE / Noise-NK (static server key) |
 |---|---|---|
-| Forward secrecy | No | Yes (ephemeral DH) |
+| Forward secrecy | No | HPKE base mode: only against sender compromise, not against theft of the server's static key (RFC 9180, §9.7.4). Noise-NK: the first message has the same limit; later transport messages are forward secret once the server's ephemeral key has been mixed in |
 | Key distribution | One shared secret out-of-band | Server public key published; authenticated variants need a client key |
 | Replay/freshness | Built in (`ts` + `req_id`) | Still needs the same explicit logic |
 | Dependencies | `cryptography` only | HPKE/Noise library (new dependency, more code to audit) |
 | Failure modes | PSK theft decrypts recorded traffic | Private-key theft + passive recording decrypts traffic |
 
-HPKE/Noise-NK with a static server key is the declared **future work** when the
-lack of forward secrecy becomes unacceptable.
+The declared **future work** is an interactive handshake with ephemeral keys on
+both sides (e.g. Noise), sending no clinical text before the handshake
+completes, authenticating the client explicitly (NK does not), and erasing
+ephemeral and session keys. HPKE alone would not remove the limitation.
 
 ## Consequences
 

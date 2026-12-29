@@ -31,6 +31,21 @@ _MANAGEMENT_PATHS = {
 
 _LOCAL_ORIGIN_HOSTS = ("127.0.0.1", "localhost", "::1")
 
+# Only inference routes (pseudonymised), model listing and /api/show metadata
+# are forwarded. Any other request is denied before encryption: a path that is
+# not matched exactly (trailing slash, query string, an API Pukara does not
+# implement) could carry clinical text that was never pseudonymised.
+_SHOW_FIELDS = {"model", "name", "verbose"}
+
+
+def _show_body_ok(body):
+    """/api/show is metadata only: a model name and an optional flag."""
+    if not isinstance(body, dict) or not set(body) <= _SHOW_FIELDS:
+        return False
+    if not isinstance(body.get("verbose", False), bool):
+        return False
+    return all(body[k] == DEFAULT_MODEL for k in ("model", "name") if k in body)
+
 
 def _is_management_path(path):
     return path in _MANAGEMENT_PATHS
@@ -92,10 +107,16 @@ def forward(method, path, body=None):
             resp_envelope = json.loads(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as exc:
         return exc.code, exc.read().decode("utf-8", "replace")
+    except (OSError, ValueError) as exc:  # unreachable, timeout, not JSON
+        sys.stderr.write(f"[local] remote proxy error: {type(exc).__name__}\n")
+        return 502, {"error": "remote proxy unavailable", "code": "remote_unavailable"}
 
-    result = json.loads(
-        secure.decrypt_response(secret, resp_envelope, req_id).decode("utf-8")
-    )
+    try:
+        plaintext = secure.decrypt_response(secret, resp_envelope, req_id)
+    except secure.SecureError:
+        sys.stderr.write("[local] remote response failed verification\n")
+        return 502, {"error": "remote response rejected", "code": "remote_response_invalid"}
+    result = json.loads(plaintext.decode("utf-8"))
     return result.get("status", 500), result.get("body")
 
 
@@ -181,6 +202,22 @@ class Handler(BaseHTTPRequestHandler):
             return False
         return host not in _LOCAL_ORIGIN_HOSTS
 
+    def _foreign_host(self):
+        """True if the Host header is not local (DNS rebinding)."""
+        host = self.headers.get("Host")
+        if not host:
+            return False
+        try:
+            return urllib.parse.urlsplit("//" + host).hostname not in _LOCAL_ORIGIN_HOSTS
+        except ValueError:
+            return True
+
+    def _deny_route(self):
+        self._send(404, {
+            "error": "Request blocked by local privacy protection: unsupported route",
+            "code": "privacy_unsupported_route",
+        })
+
     def _cors_origin(self):
         """Origin to echo into Access-Control-Allow-Origin, or None.
 
@@ -225,7 +262,7 @@ class Handler(BaseHTTPRequestHandler):
         return self.rfile.read(length) if length > 0 else b""
 
     def do_OPTIONS(self):
-        if self._foreign_origin():
+        if self._foreign_origin() or self._foreign_host():
             self.send_response(403)
             self.end_headers()
             return
@@ -238,7 +275,7 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers()
 
     def do_GET(self):
-        if self._foreign_origin():
+        if self._foreign_origin() or self._foreign_host():
             self._send(403, {"error": "forbidden"})
             return
         if self.path == "/":
@@ -272,11 +309,10 @@ class Handler(BaseHTTPRequestHandler):
         if _is_management_path(self.path):
             self._send(403, {"error": "forbidden"})
             return
-        status, body = forward("GET", self.path)
-        self._send(status, body)
+        self._deny_route()
 
     def do_POST(self):
-        if self._foreign_origin():
+        if self._foreign_origin() or self._foreign_host():
             self._send(403, {"error": "forbidden"})
             return
         raw = self._read_body()
@@ -286,6 +322,13 @@ class Handler(BaseHTTPRequestHandler):
             req_body = raw.decode("utf-8", "replace")
 
         if self.path == "/api/show":
+            if not _show_body_ok(req_body):
+                self._send(422, {
+                    "error": "Request blocked by local privacy protection: "
+                             "unsupported /api/show payload",
+                    "code": "privacy_unsupported_payload",
+                })
+                return
             status, body = forward("POST", "/api/show", req_body)
             _ensure_chat_capability(body)
             self._send(status, body)
@@ -295,40 +338,41 @@ class Handler(BaseHTTPRequestHandler):
             self._send(403, {"error": "forbidden"})
             return
 
+        if self.path not in privacy.INFERENCE_PATHS:
+            self._deny_route()
+            return
+
         want_stream = False
         if isinstance(req_body, dict) and self.path in STREAMING_PATHS:
             want_stream = bool(req_body.get("stream", False))
             req_body = dict(req_body)
             req_body["stream"] = False
 
-        if self.path in privacy.INFERENCE_PATHS:
-            _ANON_LOCK.acquire()
+        _ANON_LOCK.acquire()
+        try:
             try:
-                try:
-                    anon = get_anonymizer()
-                    if anon is None:
-                        raise RuntimeError("anonymizer unavailable")
-                    anon.reset()
-                    _anonymize_body(anon, req_body)
-                except privacy.UnsupportedPayloadError as exc:
-                    self._send(422, {
-                        "error": f"Request blocked by local privacy protection: {exc}",
-                        "code": "privacy_unsupported_payload",
-                    })
-                    return
-                except Exception as exc:  # noqa: BLE001
-                    sys.stderr.write(f"[local] anonymizer unavailable: {exc}\n")
-                    self._send(503, {
-                        "error": "Request blocked by local privacy protection: anonymizer unavailable",
-                        "code": "privacy_anonymizer_unavailable",
-                    })
-                    return
-                status, body = forward("POST", self.path, req_body)
-                body = _deanonymize_body(anon, body)
-            finally:
-                _ANON_LOCK.release()
-        else:
+                anon = get_anonymizer()
+                if anon is None:
+                    raise RuntimeError("anonymizer unavailable")
+                anon.reset()
+                _anonymize_body(anon, req_body)
+            except privacy.UnsupportedPayloadError as exc:
+                self._send(422, {
+                    "error": f"Request blocked by local privacy protection: {exc}",
+                    "code": "privacy_unsupported_payload",
+                })
+                return
+            except Exception as exc:  # noqa: BLE001
+                sys.stderr.write(f"[local] anonymizer unavailable: {exc}\n")
+                self._send(503, {
+                    "error": "Request blocked by local privacy protection: anonymizer unavailable",
+                    "code": "privacy_anonymizer_unavailable",
+                })
+                return
             status, body = forward("POST", self.path, req_body)
+            body = _deanonymize_body(anon, body)
+        finally:
+            _ANON_LOCK.release()
 
         if want_stream and self.path.startswith("/v1/") and status < 400:
             # SSE for the OpenAI-compatible endpoint. The full response is

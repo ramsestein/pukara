@@ -113,7 +113,8 @@ report vulnerabilities.
 
 Pseudonymisation metrics are regenerated from versioned JSON files with
 `make eval` and reported in [`docs/metrics.md`](docs/metrics.md). The reported
-split is **MEDDOCAN `test`** (250 documents, out-of-distribution, run once).
+split is **MEDDOCAN `test`** (250 documents, not used to train the model or derive the rules; earlier runs are
+documented in `eval/PROTOCOL.md`).
 The table compares Pukara with two **Presidio standalone baselines** using the
 same evaluator (full numbers and the per-class table are in `docs/metrics.md`):
 

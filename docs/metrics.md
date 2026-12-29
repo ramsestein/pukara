@@ -14,9 +14,9 @@ are produced by scripts in `eval/` and versioned under `eval/results/`.
 - **MEDDOCAN is clean**: the model was not trained on MEDDOCAN. `train`
   (500 docs) is burned (regexes were derived from it) and not reported;
   `dev` (250) is for development/ablations; `test` (250) is the only
-  reported split, run once.
+  reported split (run history: `eval/PROTOCOL.md`).
 
-## MEDDOCAN test (out-of-distribution, single run)
+## MEDDOCAN test (out-of-distribution)
 
 _Pukara vs the Presidio standalone baselines (out-of-the-box and configured for Spanish), same evaluator, same metrics._
 
@@ -28,6 +28,7 @@ _Pukara vs the Presidio standalone baselines (out-of-the-box and configured for 
 | PHI neutralization | 93.5% (CI 92.7%–94.2%) | 56.2% (CI 55.2%–57.2%) | 62.3% (CI 61.1%–63.5%) |
 | Leakage wide | 5.2% (CI 2.8%–8.0%) | 100.0% (CI 100.0%–100.0%) | 99.2% (CI 98.0%–100.0%) |
 | Leakage direct | 1.6% (CI 0.4%–3.2%) | 100.0% (CI 100.0%–100.0%) | 99.2% (CI 98.0%–100.0%) |
+| Any annotated PHI missed (documents) | 78.8% (CI 74.0%–83.6%) | 100.0% (CI 100.0%–100.0%) | 100.0% (CI 100.0%–100.0%) |
 
 - Pukara revision `3d4cd0193a12`; Presidio revision `b3b67b1dbfd1`; Presidio ES revision `663fffd65916`.
 

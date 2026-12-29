@@ -108,9 +108,9 @@ def main() -> int:
         "- **MEDDOCAN is clean**: the model was not trained on MEDDOCAN. `train`",
         "  (500 docs) is burned (regexes were derived from it) and not reported;",
         "  `dev` (250) is for development/ablations; `test` (250) is the only",
-        "  reported split, run once.",
+        "  reported split (run history: `eval/PROTOCOL.md`).",
         "",
-        "## MEDDOCAN test (out-of-distribution, single run)",
+        "## MEDDOCAN test (out-of-distribution)",
         "",
     ]
 
@@ -138,6 +138,7 @@ def main() -> int:
             f"| PHI neutralization | {_row(lambda d: _rate(d['phi_neutralization']))} |",
             f"| Leakage wide | {_row(lambda d: _rate(d['leakage']['wide']))} |",
             f"| Leakage direct | {_row(lambda d: _rate(d['leakage']['direct']))} |",
+            f"| Any annotated PHI missed (documents) | {_row(lambda d: _rate(d['leakage']['any_phi']))} |",
             "",
             f"- Pukara revision `{meddocan['code_revision'][:12]}`; "
             f"Presidio revision `{presidio_meddocan['code_revision'][:12] if presidio_meddocan else '—'}`; "
@@ -297,6 +298,7 @@ def main() -> int:
             f"| PHI neutralization | {_row(lambda d: _rate(d['phi_neutralization']))} |",
             f"| Leakage wide | {_row(lambda d: _rate(d['leakage']['wide']))} |",
             f"| Leakage direct | {_row(lambda d: _rate(d['leakage']['direct']))} |",
+            f"| Any annotated PHI missed (documents) | {_row(lambda d: _rate(d['leakage']['any_phi']))} |",
             "",
             "_The external `ramsestein/presidio_carmen` repository is cited only as a "
             "source evaluation (`es_core_news_md`, 1,000 docs, character Jaccard) and "
