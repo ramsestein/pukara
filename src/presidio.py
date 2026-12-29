@@ -28,7 +28,7 @@ PRESIDIO_TO_UNIFIED = {
     "URL": "URL",
     "IBAN_CODE": "ID",
     "CREDIT_CARD": "ID",
-    "NRP": "ID",          # número de pasaporte
+    "NRP": "OTHER",       # nacionalidad, religión o grupo político
     "MEDICAL_LICENSE": "ID",
     "US_DRIVER_LICENSE": "ID",
     "UK_NHS": "ID",
@@ -158,7 +158,7 @@ PRESIDIO_ES_TO_UNIFIED = {
     "ES_NIE": "ID",
     "IBAN_CODE": "ID",
     "CREDIT_CARD": "ID",
-    "NRP": "ID",
+    "NRP": "OTHER",       # nacionalidad, religión o grupo político
     "MEDICAL_LICENSE": "ID",
     "ID": "ID",
     # Sin mapear (documentado en PROTOCOL.md §6): no son identificadores de

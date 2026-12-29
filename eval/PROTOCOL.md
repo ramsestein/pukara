@@ -43,11 +43,10 @@ modelo CARMEN, además, no tiene clase de paciente: emite los nombres de pacient
 como `NOMBRE_PERSONAL_SANITARIO`, por lo que la fusión evita penalizar una
 predicción correcta por una etiqueta de rol que el anonimizador ignora.
 
-**Nota de desglose por subclase:** para que nadie tenga que fiarse de la fusión,
-la evaluación reporta, además del agregado `NAME`, el desglose por subclase
-original (`NOMBRE_PERSONAL_SANITARIO`, `NOMBRE_SUJETO_ASISTENCIA`) en
-`eval/results/meddocan.json` bajo `per_class_original`. La fusión no oculta
-información; solo añade una vista.
+**Desglose por subclase (corregido el 28-12-2026, ver §9):** este protocolo
+preveía publicar también los resultados de `NOMBRE_PERSONAL_SANITARIO` y
+`NOMBRE_SUJETO_ASISTENCIA` por separado, en un campo `per_class_original`. Ese
+desglose no se implementó: los resultados solo contienen el agregado `NAME`.
 
 ## 3. Métricas (definiciones exactas)
 
@@ -77,11 +76,11 @@ Sobre spans unificados (ver taxonomía en `src/anonymizer.py`):
 (`data/meddocan/scripts/CODALAB-Evaluation-script/`) evalúa sobre el *tagset
 original* de MEDDOCAN y su subtask-2 "merged" usa una regla de fusión por
 adyacencia no alfanumérica. Como Pukara evalúa la taxonomía unificada, la
-implementación propia es la autoritativa para este protocolo. Para garantizar
-que no nos inventamos la semántica, la implementación propia se **valida contra
-el oficial en un subconjunto** (script `eval/official_check.py`, Fase C):
-se re-mapean las etiquetas unificadas al tagset original y se confirma que el
-conteo de spans estrictos coincide con el subtask-2 strict del oficial.
+implementación propia es la autoritativa para este protocolo. **Corregido el
+28-12-2026 (ver §9):** el protocolo preveía validarla contra el oficial en un
+subconjunto, con un script `eval/official_check.py`. Esa validación no se hizo y
+el script no existe. Las cifras de este repositorio no se han contrastado con el
+evaluador oficial.
 
 ### 3.3 Neutralización label-agnostic
 
@@ -237,7 +236,7 @@ de ejecutar (versiones: Presidio `presidio_analyzer` 2.2.364, spaCy 3.8.16,
 | `ES_NIE` | `ID` | NIE español |
 | `IBAN_CODE` | `ID` | cuenta bancaria UE |
 | `CREDIT_CARD` | `ID` | tarjeta |
-| `NRP` | `ID` | pasaporte |
+| `NRP` | `OTHER` | nacionalidad, religión o grupo político (corregido, ver §9) |
 | `MEDICAL_LICENSE` | `ID` | licencia médica |
 | `ID` | `ID` | `SpacyRecognizer` |
 | `IP_ADDRESS`, `MAC_ADDRESS`, `CRYPTO` | — (sin mapear) | no son identificadores de persona |
@@ -290,3 +289,18 @@ resultados archivados en `eval/results/archive_2026-09/README.md`.
   ejecutar `make eval-carmen`.
 - El coste (`cost.json`) se volvió a medir; el hardware queda declarado en el
   propio JSON y difiere del de la v1.2.0.
+
+## 9. Correcciones a este protocolo (28 de diciembre de 2026, v1.2.2)
+
+Durante la revisión por pares se encontraron tres afirmaciones incorrectas. No
+cambia ninguna cifra publicada.
+
+- **§2, `per_class_original`:** el desglose de `NAME` por subclase original
+  estaba previsto y no se implementó.
+- **§3.2, `eval/official_check.py`:** la validación contra el evaluador oficial
+  de MEDDOCAN estaba prevista y no se hizo. El script nunca existió en el
+  repositorio.
+- **§6, `NRP`:** se asignaba a `ID` como si fuera un número de pasaporte. En
+  Presidio designa nacionalidad, religión o grupo político, y ahora se asigna a
+  `OTHER`. Al repetir la detección de Presidio sobre los 250 documentos de
+  `test`, ninguna de las dos configuraciones emitió esa entidad.

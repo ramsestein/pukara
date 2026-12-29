@@ -30,6 +30,11 @@ adheres to [Semantic Versioning](https://semver.org/).
   response).
 - Restoration keeps the asterisks around a placeholder (`**Ana Ruiz**` in the
   original text, or bold added by the model); they were removed before.
+- Presidio baseline: `NRP` (nationality, religious or political group) maps to
+  `OTHER`, not `ID`. No published figure changes: Presidio emits no `NRP` on
+  MEDDOCAN `test`.
+- `eval/PROTOCOL.md` no longer claims a validation against the official MEDDOCAN
+  evaluator or a `per_class_original` breakdown; neither was done (section 9).
 - Documentation: forward-secrecy properties of HPKE and Noise-NK; run history of
   MEDDOCAN `test`; SHA-256 of the BERT weights in the 1.2.0 entry.
 
