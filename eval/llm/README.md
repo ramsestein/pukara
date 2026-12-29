@@ -41,7 +41,7 @@ the wrong sex or age statements.
 
 Ollama 0.40.21 with `qwen4:latest` (56.4B, Q4_K_M) and
 `hdnh2006/salamandra-2b-instruct` (Q4_K_M); digests and library versions are in
-`resultados/entorno.json`. The Pukara code was that of commit `62b959f` (the
+`resultados/entorno.json`. The Pukara code was that of commit `c350c77` (the
 hash of its `src/` is `sha256_src_pukara` in the same file), before the fix that
 keeps asterisks around placeholders. Two of the 400 responses obtained through
 Pukara had an asterisk next to a placeholder.
