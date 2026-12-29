@@ -27,7 +27,7 @@ authors:
     orcid: "https://orcid.org/0009-0001-6878-2008"
     affiliation: "Hospital Clínic de Barcelona, Universitat de Barcelona"
 repository-code: "https://github.com/ramsestein/pukara"
-# doi: pending for v1.2.2 (v1.2.1: 10.5281/zenodo.23938794)
+doi: "10.5281/zenodo.25738715"
 keywords:
   - ollama
   - encryption

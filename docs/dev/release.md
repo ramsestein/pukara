@@ -47,5 +47,5 @@ git push origin vX.Y.Z
 - [x] Version, changelog and documentation.
 - [x] Peer-review analyses on a clean tree and `docs/metrics.md` regenerated.
 - [x] LLM experiments archived in `eval/llm/`.
-- [ ] DOI reserved in Zenodo and added to `README.md` and `CITATION.cff`.
+- [x] DOI reserved in Zenodo and added to `README.md` and `CITATION.cff`.
 - [ ] Tag, GitHub release and Zenodo publication.
