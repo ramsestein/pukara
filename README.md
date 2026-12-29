@@ -7,7 +7,7 @@
 [![CI](https://github.com/ramsestein/pukara/actions/workflows/ci.yml/badge.svg)](https://github.com/ramsestein/pukara/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue)]()
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
-[![Version](https://img.shields.io/badge/Version-1.2.1-orange)]()
+[![Version](https://img.shields.io/badge/Version-1.2.2-orange)]()
 
 A privacy-first, self-hosted gateway for local large language models
 ([Ollama](https://ollama.com)). Pukara runs a Dockerized Ollama server behind an
@@ -23,13 +23,13 @@ resilient stronghold around your model.
 | Field | Value |
 |---|---|
 | Name | Pukara |
-| Version | 1.2.1 |
+| Version | 1.2.2 |
 | License | [MIT](LICENSE) |
 | Language | Python 3.9+ |
 | Dependencies | `cryptography`, `numpy` (core); `torch`, `transformers`, `huggingface_hub` (client) |
 | Repository | https://github.com/ramsestein/pukara |
 | CI | [GitHub Actions](.github/workflows/ci.yml) |
-| DOI | https://doi.org/10.5281/zenodo.23938794 (Zenodo release `v1.2.1`; `v1.2.0`: https://doi.org/10.5281/zenodo.23050229) |
+| DOI | Pending for `v1.2.2` (`v1.2.1`: https://doi.org/10.5281/zenodo.23938794; `v1.2.0`: https://doi.org/10.5281/zenodo.23050229) |
 
 ## Abstract
 
@@ -140,7 +140,12 @@ produced in an environment where BERT only processed the first 512-token
 window of each document; they are archived with the evidence in
 [`eval/results/archive_2026-09/`](eval/results/archive_2026-09/README.md).
 
-CARMEN-I is not reported in v1.2.1: the model was fine-tuned on it, and the
+Version 1.2.2 does not change the detector or these figures. It adds breakdowns
+by component, region and original class (`eval/revision.py`,
+`eval/original_classes.py`) and an experiment with two local LLMs
+([`eval/llm/`](eval/llm/README.md)).
+
+CARMEN-I is not reported: the model was fine-tuned on it, and the
 corpus requires credentialed access (PhysioNet). Researchers with access can
 run `make eval-carmen` with the corpus under `data/carmen`.
 
@@ -168,6 +173,13 @@ run `make eval-carmen` with the corpus under `data/carmen`.
   clinical-domain-specific, so a clinical-concept retention metric would bias
   the evaluation to that domain; the domain-agnostic over-redaction metric is
   used instead.
+- **Restoring the wrong entity.** If the model swaps two valid placeholders, or
+  an `s` directly follows a placeholder, the restored text can be wrong without
+  warning.
+- **Errors introduced in model outputs.** With two local models, summaries
+  produced through Pukara stated a wrong sex or age more often than those of the
+  original text. Check outputs against the source. See
+  [`eval/llm/README.md`](eval/llm/README.md).
 - **Out-of-distribution evaluation.** The BERT model is fine-tuned on
   CARMEN-I; MEDDOCAN is a different clinical corpus (neutralization 93.5 %).
 - **Corpus mismatch.** MEDDOCAN consists of structured clinical cases with a

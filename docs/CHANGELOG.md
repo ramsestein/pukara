@@ -4,7 +4,7 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project
 adheres to [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [1.2.2] - 2026-12-29
 
 ### Security
 
@@ -25,6 +25,9 @@ adheres to [Semantic Versioning](https://semver.org/).
 - `eval/original_classes.py`: results by original MEDDOCAN class for Pukara and
   both Presidio configurations, planned in the protocol and missing until now.
 
+- `eval/llm/`: paired experiment with two local LLMs through the complete path,
+  recovery test and blinded review, with protocols, scripts and responses.
+
 ### Fixed
 
 - The local endpoint answers 502 when the remote proxy is unreachable or its
@@ -32,6 +35,7 @@ adheres to [Semantic Versioning](https://semver.org/).
   response).
 - Restoration keeps the asterisks around a placeholder (`**Ana Ruiz**` in the
   original text, or bold added by the model); they were removed before.
+- The desktop client shows the installed version in its title.
 - Presidio baseline: `NRP` (nationality, religious or political group) maps to
   `OTHER`, not `ID`. No published figure changes: Presidio emits no `NRP` on
   MEDDOCAN `test`.
@@ -44,6 +48,8 @@ adheres to [Semantic Versioning](https://semver.org/).
 
 - An `s` directly after a placeholder is treated as a suffix added by the model
   and removed, so a partly detected `Torres` is restored as `Torre`.
+- Model outputs obtained through Pukara can state a wrong sex or age
+  (`eval/llm/README.md`).
 
 ## [1.2.1] - 2026-11-05
 

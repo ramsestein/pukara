@@ -21,7 +21,7 @@ import urllib.request
 from pathlib import Path
 from tkinter import messagebox, scrolledtext, ttk
 
-from . import PROJECT_ROOT, privacy, secure
+from . import PROJECT_ROOT, __version__, privacy, secure
 
 ROOT = PROJECT_ROOT
 DEFAULT_MODEL_REPO = "BSC-NLP4BIA/bsc-bio-ehr-es-carmen-anon"
@@ -253,7 +253,7 @@ class CollapsibleSection(ttk.Frame):
 class ClientApp:
     def __init__(self, root):
         self.root = root
-        self.root.title("Pukara v1.2.0 - Secure Ollama")
+        self.root.title(f"Pukara v{__version__} - Secure Ollama")
         self._set_icon()
         self.env = load_env()
         self.ollama_proc = None

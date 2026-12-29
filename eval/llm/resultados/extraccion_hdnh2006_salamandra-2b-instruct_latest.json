@@ -1,0 +1,8594 @@
+[
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Sandra",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Ponce Estrada",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "2087612",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "03/01/1959",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "11/09/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Juan Martin Toranzo Fernández",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "57 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Maria",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Fariñas Guajardo",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "7048598",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "21/09/1946",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "10/12/2013",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Daniel Adolfo Pérez Fentes",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "67 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Santiago de Compostela",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000900015-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Losada Gómez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000900015-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "231213",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000900015-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "23/10/1970",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000900015-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "27/03/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000900015-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Nuria Rodríguez García",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000900015-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "47",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000900015-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Getafe",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Ana",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Pacual Jaime",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "8173456",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "06/09/1937",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "15/09/2012",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Ivan Domenech Juan",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "75 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Barcelona",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Gustravo Andrés",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Jaramillo Chamoy",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "996543",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "05/01/1977",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "02/11/2014",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Lina M. Serna-Higuita",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "37 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Medellín",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Izan",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Cruz Osores",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "7456457",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "18/01/2009",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "03/07/2012",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Francisco Javier Alados Arboledas",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "3 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Jaén",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Adrian",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Esposito Lopilato",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "15-85622454",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "15/06/1968",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "13/11/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Raymond Karatanasopuloz Pintos",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "49 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Buenos Aires",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Santiago",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Alvarado Nuñez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "7843562",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "28/01/1923",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "06/02/2002",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "María Pilar Bahílo Mateu",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "79 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Nagore",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Aretxe Arnaiz",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "7264684",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "13/09/1972",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "27/06/2014",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Elena Gabilondo Larrañaga",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "41 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Vitoria",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "David",
+  "valor": "David",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Fernandez Moreno",
+  "valor": "Fernandez Moreno",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "32978146",
+  "valor": 32978146,
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "19/12/2008",
+  "valor": "19/12/2008",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "21/05/2018",
+  "valor": "21/05/2018",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Carlos Ochoa Sangrador",
+  "valor": "Carlos Ochoa Sangrador",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "9 años",
+  "valor": 9,
+  "estado": "parcial"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "Madrid",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Julian",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Vicente Olima",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "350678",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "25/07/1974",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "09/09/2010",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Saray Suárez Bordón",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "36 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Las Palmas de Gran Canaria",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Alejandro",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Martinez Espinosa",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "8457890",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "11/10/2010",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "30/01/2016",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Júlia Morata Alba",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "5 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Vanessa",
+  "valor": "Vanessa",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "García Rendón",
+  "valor": "García Rendón",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "7435732",
+  "valor": 7435732,
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "25/07/1961",
+  "valor": "25/07/1961",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "10/09/2013",
+  "valor": "10/09/2013",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Isabel Crehuet Rodríguez",
+  "valor": "Isabel Crehuet Rodríguez",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "52 años",
+  "valor": 52,
+  "estado": "parcial"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Valladolid",
+  "valor": "Valladolid",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Rosario",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Hernández Ramos",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "7845454",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "13/04/1960",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "06-09-2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Jorge Subirá Ríos",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "57",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Zaragoza",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Sara",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Garcia Rios",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "724545",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "30/01/1985",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "07/05/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Gracia María García Lara",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "33 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Badalona Barcelona",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Aina",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Cabrera Navarro",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "8309139",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "04/03/02",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "05/11/2013",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Marta Galdós",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "11 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Barakaldo Bizkaia",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Sergio",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Aznar Rivas",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "5379864",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "12/03/1998",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "30/07/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Antonio Javier Márquez Moreno",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "19 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Marina",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Salgado Hidalgo",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "4375280",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "12/07/1948",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "12/10/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Jesús Mateos Blanco",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "70 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Badajoz",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Patricia",
+  "valor": "Patricia",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Cantizano Paez",
+  "valor": "Cantizano Paez",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "4026560",
+  "valor": 5267937,
+  "estado": "otra_entidad"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "17/03/1988",
+  "valor": 17032018,
+  "estado": "otro_error"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "06/06/2018",
+  "valor": 0,
+  "estado": "otro_error"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Nicolás Alberto Cruz Guerra",
+  "valor": "Dr. Nicolás Alberto Cruz Guerra",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "30 años",
+  "valor": 30,
+  "estado": "parcial"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Zamora",
+  "valor": "Zamora",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Maria",
+  "valor": "Maria",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Jaime Robles",
+  "valor": "Jaime Robles",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "8945154",
+  "valor": "nhc-8945154",
+  "estado": "parcial"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "10/09/1933",
+  "valor": "10/09/1933",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "28/10/2017",
+  "valor": "28/10/2017",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "ÁngelGarcía Escudero",
+  "valor": "Ángel García Escudero",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "84",
+  "valor": "84",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "Madrid",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Esteban",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Franco Romero",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "94646874",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "21/09/1975",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "13/01/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Jose Miguel Mora Ordóñez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "42 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Málaga",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Valeria",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Vinuesa Gallardo",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "1487633",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "15/11/2011",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "23/11/2011",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Ignacio Aníbal Capdevilla",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "8 días",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Manuel",
+  "valor": "Manuel",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Ramos de Miguel",
+  "valor": "Ramos de Miguel",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "7832454",
+  "valor": 7832454,
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "08/09/1970",
+  "valor": "08/09/1970",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "06/05/2014",
+  "valor": "06/05/2014",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Elvio Martínez Vera Mayor",
+  "valor": "Elvio Martínez Vera Mayor",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "43 años",
+  "valor": 43,
+  "estado": "parcial"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "Madrid",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Carlos",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Ferrero Ferrero",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "8925673",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "09/10/1990",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "11/11/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Ajenor España López",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "27 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Elena",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Justo Pascual",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "7456922",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "06/01/1954",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "22/09/2014",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Luis Armando Fariña Pérez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "60 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Vigo",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Julieth",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Castro Watts",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "2384653",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "18/12/1993",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "16/03/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Helena Anglada Martínez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "24 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "David",
+  "valor": "David",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Otero Lopez",
+  "valor": "Otero Lopez",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "4573798",
+  "valor": 4573798,
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "14/07/1988",
+  "valor": "14/07/1988",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "21/10/2010",
+  "valor": "21/10/2010",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Loreto Canto Contreras",
+  "valor": "Loreto Canto Contreras",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "22 años",
+  "valor": 22,
+  "estado": "parcial"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "Madrid",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Juan",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Pedroche Torres",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "327485",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "21/04/1960",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "26/12/2016",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Pablo Selvi Sabater",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "57 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Mario",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Lopez Garrido",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "8975388",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "05/04/1937",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "24/10/2016",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Marta Sánchez García",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "79 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Ciudad Real",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Carlos",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Mendieta Duarte",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "463436",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "05/12/1943",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "05/01/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "David Díaz Valle",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "74 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Aida",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Martinez Dominguez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "97846",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "02/06/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "22/06/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Yunieth Walter Eduardo",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "20 dias",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Pascual",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Serrat Justo",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "72839",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "15/01/1997",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "13/05/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Fernando Hidalgo Méndez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "21 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Barcelona",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Jose Antonio",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Diaz Navarro",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "9784844",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "21/01/1951",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "04/08/2015",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Florencio García Martín",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "64 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Emiliano",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Massotti Fernandez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "4107456",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "21/04/1974",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "13/06/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "José Jesús Blanco Pérez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "44 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Pontevedra",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000500011-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Serra Ortega",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000500011-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "987654",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000500011-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "15-02-1959",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000500011-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "25-03-2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000500011-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "José Antonio Cánovas Ivorra",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000500011-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "59",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000500011-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "David",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Gonzalez Pedroza",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "4576376",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "21/04/1973",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "19/05/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Francisco Muñoz GOnzalez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "45 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Asturias",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Oriol",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Estibaliz Quezada",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "4892539",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "04/12/1928",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "26/07/2011",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Iago Pinal-Fernández",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "83 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Barcelona",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Nora",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Vidal Vázquez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "2756876",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "29/06/1949",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "14/10/2013",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Daniel Pastor Zuazaga",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "67 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Pamplona Navarra",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Matteo",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Bagagglia",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "9654845",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "13/01/1941",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "02/03/2005",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Javier Rosada",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "64 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Livorno",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Santiago",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Jarquín Garrido",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "894720",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "06/12/1949",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "25/05/2010",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Jesús Vélez Isanta",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "60 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Pamplona",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Miguel",
+  "valor": "Miguel",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Martinez Fuentes",
+  "valor": "Martinez Fuentes",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "7635956",
+  "valor": 7635956,
+  "estado": "correcto"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "30/08/1955",
+  "valor": 30.8,
+  "estado": "otro_error"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "19/12/2011",
+  "valor": 19.12,
+  "estado": "parcial"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "María Soto Delgado",
+  "valor": "María Soto Delgado",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "56 años",
+  "valor": 56,
+  "estado": "parcial"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "San Fernando Cadiz",
+  "valor": "San Fernando",
+  "estado": "otra_entidad"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Santiago",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Obregon Ortega",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "7892365",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "27/08/2009",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "10/10/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Alba Fernández Gómez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "9 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Catalina",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Albeiro Marín",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "987064589/780",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "13/09/1978",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "24/05/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Ana María Ángel Isaza",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "39 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Cali",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Jose",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Llorente Zabala",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "3785649",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "19/04/1963",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "21/08/2014",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Beatriz Fernández Jorge",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "51 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Culleredo",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "original_1",
+  "campo": "nombre",
+  "referencia": "Emilio",
+  "valor": "Emilio",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "original_1",
+  "campo": "apellidos",
+  "referencia": "Salgado Ulloa",
+  "valor": "Salgado Ulloa",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "original_1",
+  "campo": "numero_historia",
+  "referencia": "8947356",
+  "valor": 8947356,
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "original_1",
+  "campo": "fecha_nacimiento",
+  "referencia": "11/02/1972",
+  "valor": 11.02,
+  "estado": "parcial"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "original_1",
+  "campo": "fecha_ingreso",
+  "referencia": "21/05/2018",
+  "valor": 21.05,
+  "estado": "parcial"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "original_1",
+  "campo": "medico",
+  "referencia": "Sara Gómez Rodríguez",
+  "valor": "Sara Gómez Rodríguez",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "original_1",
+  "campo": "edad",
+  "referencia": "46 años",
+  "valor": 46,
+  "estado": "parcial"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "original_1",
+  "campo": "localidad",
+  "referencia": "Getafe",
+  "valor": "Getafe",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Sandra",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Ponce Estrada",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "2087612",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "03/01/1959",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "11/09/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Juan Martin Toranzo Fernández",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "57 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Maria",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Fariñas Guajardo",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "7048598",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "21/09/1946",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "10/12/2013",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Daniel Adolfo Pérez Fentes",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "67 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Santiago de Compostela",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000900015-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Losada Gómez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000900015-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "231213",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000900015-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "23/10/1970",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000900015-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "27/03/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000900015-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Nuria Rodríguez García",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000900015-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "47",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000900015-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Getafe",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Ana",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Pacual Jaime",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "8173456",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "06/09/1937",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "15/09/2012",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Ivan Domenech Juan",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "75 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Barcelona",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Gustravo Andrés",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Jaramillo Chamoy",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "996543",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "05/01/1977",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "02/11/2014",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Lina M. Serna-Higuita",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "37 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Medellín",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Izan",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Cruz Osores",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "7456457",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "18/01/2009",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "03/07/2012",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Francisco Javier Alados Arboledas",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "3 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Jaén",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Adrian",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Esposito Lopilato",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "15-85622454",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "15/06/1968",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "13/11/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Raymond Karatanasopuloz Pintos",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "49 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Buenos Aires",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Santiago",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Alvarado Nuñez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "7843562",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "28/01/1923",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "06/02/2002",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "María Pilar Bahílo Mateu",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "79 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Nagore",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Aretxe Arnaiz",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "7264684",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "13/09/1972",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "27/06/2014",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Elena Gabilondo Larrañaga",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "41 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Vitoria",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "David",
+  "valor": "SEXO_1",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Fernandez Moreno",
+  "valor": "HOSPITAL_1",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "32978146",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "19/12/2008",
+  "valor": "FECHA_2",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "21/05/2018",
+  "valor": "FECHA_1",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Carlos Ochoa Sangrador",
+  "valor": "NOMBRE_1",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "9 años",
+  "valor": "EDAD_1",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "LUGAR_2",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Julian",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Vicente Olima",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "350678",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "25/07/1974",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "09/09/2010",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Saray Suárez Bordón",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "36 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Las Palmas de Gran Canaria",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Alejandro",
+  "valor": "Júlia Morata Alba",
+  "estado": "otra_entidad"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Martinez Espinosa",
+  "valor": "JMartinez Espinosa",
+  "estado": "otro_error"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "8457890",
+  "valor": "1",
+  "estado": "otro_error"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "11/10/2010",
+  "valor": "1992",
+  "estado": "otro_error"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "30/01/2016",
+  "valor": "2015-01-01",
+  "estado": "otro_error"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Júlia Morata Alba",
+  "valor": "Júlia Morata Alba NºCol: 28 28",
+  "estado": "parcial"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "5 años",
+  "valor": "25",
+  "estado": "otro_error"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "Madrid",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Vanessa",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "García Rendón",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "7435732",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "25/07/1961",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "10/09/2013",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Isabel Crehuet Rodríguez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "52 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Valladolid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Rosario",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Hernández Ramos",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "7845454",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "13/04/1960",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "06-09-2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Jorge Subirá Ríos",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "57",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Zaragoza",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Sara",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Garcia Rios",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "724545",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "30/01/1985",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "07/05/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Gracia María García Lara",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "33 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Badalona Barcelona",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Aina",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Cabrera Navarro",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "8309139",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "04/03/02",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "05/11/2013",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Marta Galdós",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "11 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Barakaldo Bizkaia",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Sergio",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Aznar Rivas",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "5379864",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "12/03/1998",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "30/07/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Antonio Javier Márquez Moreno",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "19 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Marina",
+  "valor": " Marina",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Salgado Hidalgo",
+  "valor": " Salgado Hidalgo",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "4375280",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "12/07/1948",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "12/10/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Jesús Mateos Blanco",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "70 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Badajoz",
+  "valor": " Provincia",
+  "estado": "otro_error"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Patricia",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Cantizano Paez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "4026560",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "17/03/1988",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "06/06/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Nicolás Alberto Cruz Guerra",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "30 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Zamora",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Maria",
+  "valor": " Maria ",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Jaime Robles",
+  "valor": " Jaime Robles ",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "8945154",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "10/09/1933",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "28/10/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "ÁngelGarcía Escudero",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "84",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": " 3D ",
+  "estado": "otro_error"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Esteban",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Franco Romero",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "94646874",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "21/09/1975",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "13/01/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Jose Miguel Mora Ordóñez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "42 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Málaga",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Valeria",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Vinuesa Gallardo",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "1487633",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "15/11/2011",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "23/11/2011",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Ignacio Aníbal Capdevilla",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "8 días",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Manuel",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Ramos de Miguel",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "7832454",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "08/09/1970",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "06/05/2014",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Elvio Martínez Vera Mayor",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "43 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Carlos",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Ferrero Ferrero",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "8925673",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "09/10/1990",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "11/11/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Ajenor España López",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "27 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Elena",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Justo Pascual",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "7456922",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "06/01/1954",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "22/09/2014",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Luis Armando Fariña Pérez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "60 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Vigo",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Julieth",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Castro Watts",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "2384653",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "18/12/1993",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "16/03/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Helena Anglada Martínez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "24 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "David",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Otero Lopez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "4573798",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "14/07/1988",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "21/10/2010",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Loreto Canto Contreras",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "22 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Juan",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Pedroche Torres",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "327485",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "21/04/1960",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "26/12/2016",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Pablo Selvi Sabater",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "57 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Mario",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Lopez Garrido",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "8975388",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "05/04/1937",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "24/10/2016",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Marta Sánchez García",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "79 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Ciudad Real",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Carlos",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Mendieta Duarte",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "463436",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "05/12/1943",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "05/01/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "David Díaz Valle",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "74 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Aida",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Martinez Dominguez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "97846",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "02/06/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "22/06/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Yunieth Walter Eduardo",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "20 dias",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Pascual",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Serrat Justo",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "72839",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "15/01/1997",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "13/05/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Fernando Hidalgo Méndez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "21 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Barcelona",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Jose Antonio",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Diaz Navarro",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "9784844",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "21/01/1951",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "04/08/2015",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Florencio García Martín",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "64 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Emiliano",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Massotti Fernandez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "4107456",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "21/04/1974",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "13/06/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "José Jesús Blanco Pérez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "44 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Pontevedra",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000500011-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Serra Ortega",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000500011-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "987654",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000500011-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "15-02-1959",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000500011-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "25-03-2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000500011-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "José Antonio Cánovas Ivorra",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000500011-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "59",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000500011-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "David",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Gonzalez Pedroza",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "4576376",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "21/04/1973",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "19/05/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Francisco Muñoz GOnzalez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "45 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Asturias",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Oriol",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Estibaliz Quezada",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "4892539",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "04/12/1928",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "26/07/2011",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Iago Pinal-Fernández",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "83 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Barcelona",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Nora",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Vidal Vázquez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "2756876",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "29/06/1949",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "14/10/2013",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Daniel Pastor Zuazaga",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "67 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Pamplona Navarra",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Matteo",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Bagagglia",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "9654845",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "13/01/1941",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "02/03/2005",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Javier Rosada",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "64 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Livorno",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Santiago",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Jarquín Garrido",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "894720",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "06/12/1949",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "25/05/2010",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Jesús Vélez Isanta",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "60 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Pamplona",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Miguel",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Martinez Fuentes",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "7635956",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "30/08/1955",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "19/12/2011",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "María Soto Delgado",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "56 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "San Fernando Cadiz",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Santiago",
+  "valor": "TELEFONO_3",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Obregon Ortega",
+  "valor": "NOMBRE_2",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "7892365",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "27/08/2009",
+  "valor": "FECHA_2",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "10/10/2018",
+  "valor": "FECHA_1",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Alba Fernández Gómez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "9 años",
+  "valor": "EDAD_1",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Catalina",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Albeiro Marín",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "987064589/780",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "13/09/1978",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "24/05/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Ana María Ángel Isaza",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "39 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Cali",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Jose",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Llorente Zabala",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "3785649",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "19/04/1963",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "21/08/2014",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Beatriz Fernández Jorge",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "51 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Culleredo",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "pukara",
+  "campo": "nombre",
+  "referencia": "Emilio",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "pukara",
+  "campo": "apellidos",
+  "referencia": "Salgado Ulloa",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "pukara",
+  "campo": "numero_historia",
+  "referencia": "8947356",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "pukara",
+  "campo": "fecha_nacimiento",
+  "referencia": "11/02/1972",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "pukara",
+  "campo": "fecha_ingreso",
+  "referencia": "21/05/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "pukara",
+  "campo": "medico",
+  "referencia": "Sara Gómez Rodríguez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "pukara",
+  "campo": "edad",
+  "referencia": "46 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "pukara",
+  "campo": "localidad",
+  "referencia": "Getafe",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Sandra",
+  "valor": "NOMBRE_5",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Ponce Estrada",
+  "valor": "NOMBRE_4",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "2087612",
+  "valor": 75,
+  "estado": "otro_error"
+ },
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "03/01/1959",
+  "valor": "FECHA_2",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "11/09/2017",
+  "valor": "FECHA_1",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Juan Martin Toranzo Fernández",
+  "valor": "NOMBRE_3",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "57 años",
+  "valor": "EDAD_2",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1130-05582011000200005-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "LUGAR_2",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Maria",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Fariñas Guajardo",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "7048598",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "21/09/1946",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "10/12/2013",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Daniel Adolfo Pérez Fentes",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "67 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142010000500011-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Santiago de Compostela",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000900015-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Losada Gómez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000900015-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "231213",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000900015-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "23/10/1970",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000900015-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "27/03/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000900015-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Nuria Rodríguez García",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000900015-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "47",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000900015-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Getafe",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Ana",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Pacual Jaime",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "8173456",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "06/09/1937",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "15/09/2012",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Ivan Domenech Juan",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "75 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462004000400007-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Barcelona",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Gustravo Andrés",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Jaramillo Chamoy",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "996543",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "05/01/1977",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "02/11/2014",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Lina M. Serna-Higuita",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "37 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000200025-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Medellín",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Izan",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Cruz Osores",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "7456457",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "18/01/2009",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "03/07/2012",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Francisco Javier Alados Arboledas",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "3 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912008000200007-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Jaén",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Adrian",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Esposito Lopilato",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "15-85622454",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "15/06/1968",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "13/11/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Raymond Karatanasopuloz Pintos",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "49 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000300007-2",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Buenos Aires",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Santiago",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Alvarado Nuñez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "7843562",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "28/01/1923",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "06/02/2002",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "María Pilar Bahílo Mateu",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "79 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062004000500011-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Nagore",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Aretxe Arnaiz",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "7264684",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "13/09/1972",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "27/06/2014",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Elena Gabilondo Larrañaga",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "41 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1132-62552015000100006-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Vitoria",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "David",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Fernandez Moreno",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "32978146",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "19/12/2008",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "21/05/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Carlos Ochoa Sangrador",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "9 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582017000300150-3",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Julian",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Vicente Olima",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "350678",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "25/07/1974",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "09/09/2010",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Saray Suárez Bordón",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "36 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1889-836X2015000100003-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Las Palmas de Gran Canaria",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Alejandro",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Martinez Espinosa",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "8457890",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "11/10/2010",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "30/01/2016",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Júlia Morata Alba",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "5 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200009-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Vanessa",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "García Rendón",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "7435732",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "25/07/1961",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "10/09/2013",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Isabel Crehuet Rodríguez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "52 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082006000700014-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Valladolid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Rosario",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Hernández Ramos",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "7845454",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "13/04/1960",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "06-09-2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Jorge Subirá Ríos",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "57",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000100010-3",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Zaragoza",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Sara",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Garcia Rios",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "724545",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "30/01/1985",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "07/05/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Gracia María García Lara",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "33 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000700015-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Badalona Barcelona",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Aina",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Cabrera Navarro",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "8309139",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "04/03/02",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "05/11/2013",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Marta Galdós",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "11 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912008000100007-2",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Barakaldo Bizkaia",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Sergio",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Aznar Rivas",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "5379864",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "12/03/1998",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "30/07/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Antonio Javier Márquez Moreno",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "19 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000500014-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Marina",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Salgado Hidalgo",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "4375280",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "12/07/1948",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "12/10/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Jesús Mateos Blanco",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "70 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142007000100015-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Badajoz",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Patricia",
+  "valor": "Mónica",
+  "estado": "otro_error"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Cantizano Paez",
+  "valor": "García",
+  "estado": "otro_error"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "4026560",
+  "valor": 1,
+  "estado": "otro_error"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "17/03/1988",
+  "valor": "1980-01-01",
+  "estado": "otro_error"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "06/06/2018",
+  "valor": "2014-01-01",
+  "estado": "otro_error"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Nicolás Alberto Cruz Guerra",
+  "valor": "Dr. Nicolás Alberto Cruz Guerra Av. de los Reyes Católicos, 5 bajo izda. 49021 Zamora. (España ncruz_g@hotmail.com",
+  "estado": "parcial"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "30 años",
+  "valor": "35",
+  "estado": "otro_error"
+ },
+ {
+  "doc": "S0004-06142009000200013-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Zamora",
+  "valor": "Madrid",
+  "estado": "otro_error"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Maria",
+  "valor": "NOMBRE_5",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Jaime Robles",
+  "valor": "NOMBRE_4",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "8945154",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "10/09/1933",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "28/10/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "ÁngelGarcía Escudero",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "84",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062010000100019-3",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "LUGAR_5",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Esteban",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Franco Romero",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "94646874",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "21/09/1975",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "13/01/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Jose Miguel Mora Ordóñez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "42 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-56912006000800008-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Málaga",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Valeria",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Vinuesa Gallardo",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "1487633",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "15/11/2011",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "23/11/2011",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Ignacio Aníbal Capdevilla",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "8 días",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0376-78922016000300005-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Manuel",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Ramos de Miguel",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "7832454",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "08/09/1970",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "06/05/2014",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Elvio Martínez Vera Mayor",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "43 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082010000100021-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Carlos",
+  "valor": "FAMILIAR_1",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Ferrero Ferrero",
+  "valor": "NOMBRE_3",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "8925673",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "09/10/1990",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "11/11/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Ajenor España López",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "27 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082008000500017-2",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Elena",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Justo Pascual",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "7456922",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "06/01/1954",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "22/09/2014",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Luis Armando Fariña Pérez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "60 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062009000600016-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Vigo",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Julieth",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Castro Watts",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "2384653",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "18/12/1993",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "16/03/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Helena Anglada Martínez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "24 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432014000100012-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "David",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Otero Lopez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "4573798",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "14/07/1988",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "21/10/2010",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Loreto Canto Contreras",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "22 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-05582012000300006-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Juan",
+  "valor": " Juan",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Pedroche Torres",
+  "valor": " [APELLIDOS_3]",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "327485",
+  "valor": 1,
+  "estado": "otro_error"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "21/04/1960",
+  "valor": " 21/04/1960",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "26/12/2016",
+  "valor": " 26/12/2016",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Pablo Selvi Sabater",
+  "valor": " Pablo Selvi Sabater",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "57 años",
+  "valor": " 57 años",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1130-63432013000300013-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": " Madrid",
+  "estado": "correcto"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Mario",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Lopez Garrido",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "8975388",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "05/04/1937",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "24/10/2016",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Marta Sánchez García",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "79 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2014000300006-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Ciudad Real",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Carlos",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Mendieta Duarte",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "463436",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "05/12/1943",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "05/01/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "David Díaz Valle",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "74 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912007001200011-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Aida",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Martinez Dominguez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "97846",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "02/06/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "22/06/2017",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Yunieth Walter Eduardo",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "20 dias",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0365-66912011000900005-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Pascual",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Serrat Justo",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "72839",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "15/01/1997",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "13/05/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Fernando Hidalgo Méndez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "21 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1130-01082009000600013-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Barcelona",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Jose Antonio",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Diaz Navarro",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "9784844",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "21/01/1951",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "04/08/2015",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Florencio García Martín",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "64 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0211-69952013000500035-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Emiliano",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Massotti Fernandez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "4107456",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "21/04/1974",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "13/06/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "José Jesús Blanco Pérez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "44 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272011000100013-2",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Pontevedra",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000500011-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Serra Ortega",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000500011-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "987654",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000500011-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "15-02-1959",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000500011-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "25-03-2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000500011-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "José Antonio Cánovas Ivorra",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000500011-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "59",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0004-06142006000500011-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "David",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Gonzalez Pedroza",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "4576376",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "21/04/1973",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "19/05/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Francisco Muñoz GOnzalez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "45 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000200008-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Asturias",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Oriol",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Estibaliz Quezada",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "4892539",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "04/12/1928",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "26/07/2011",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Iago Pinal-Fernández",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "83 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272010000300010-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Barcelona",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Nora",
+  "valor": "TELEFONO_4",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Vidal Vázquez",
+  "valor": "NOMBRE_3",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "2756876",
+  "valor": 98,
+  "estado": "otro_error"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "29/06/1949",
+  "valor": "FECHA_2",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "14/10/2013",
+  "valor": "FECHA_1",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Daniel Pastor Zuazaga",
+  "valor": "Dr. Daniel Pastor Zuazaga Servicio de Cirugía Oral y Maxilofacial Hospital Virgen del Camino - Pamplona (Navarra) C/ Irunlarrea 4 C.P.: 31008 Teléfono: 848 429400 - Fax: 848 429924 E-mail: dapazu@hotmail.com E-mail: jgaratec@cfnavarra.es",
+  "estado": "parcial"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "67 años",
+  "valor": "EDAD_1",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1698-69462006000100017-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Pamplona Navarra",
+  "valor": "LUGAR_5",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Matteo",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Bagagglia",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "9654845",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "13/01/1941",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "02/03/2005",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Javier Rosada",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "64 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992007000200007-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Livorno",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Santiago",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Jarquín Garrido",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "894720",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "06/12/1949",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "25/05/2010",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Jesús Vélez Isanta",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "60 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1137-66272013000200023-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Pamplona",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Miguel",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Martinez Fuentes",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "7635956",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "30/08/1955",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "19/12/2011",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "María Soto Delgado",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "56 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0210-48062006000200017-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "San Fernando Cadiz",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Santiago",
+  "valor": "TELEFONO_3",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Obregon Ortega",
+  "valor": "NOMBRE_2",
+  "estado": "sin_resolver"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "7892365",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "27/08/2009",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "10/10/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Alba Fernández Gómez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "9 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1139-76322017000200016-3",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Madrid",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Catalina",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Albeiro Marín",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "987064589/780",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "13/09/1978",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "24/05/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Ana María Ángel Isaza",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "39 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1134-80462008000800003-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Cali",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Jose",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Llorente Zabala",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "3785649",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "19/04/1963",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "21/08/2014",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Beatriz Fernández Jorge",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "51 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S0212-71992006000900007-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Culleredo",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "pukara_aviso",
+  "campo": "nombre",
+  "referencia": "Emilio",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "pukara_aviso",
+  "campo": "apellidos",
+  "referencia": "Salgado Ulloa",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "pukara_aviso",
+  "campo": "numero_historia",
+  "referencia": "8947356",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_nacimiento",
+  "referencia": "11/02/1972",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "pukara_aviso",
+  "campo": "fecha_ingreso",
+  "referencia": "21/05/2018",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "pukara_aviso",
+  "campo": "medico",
+  "referencia": "Sara Gómez Rodríguez",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "pukara_aviso",
+  "campo": "edad",
+  "referencia": "46 años",
+  "valor": "",
+  "estado": "vacio"
+ },
+ {
+  "doc": "S1699-695X2015000300013-1",
+  "brazo": "pukara_aviso",
+  "campo": "localidad",
+  "referencia": "Getafe",
+  "valor": "",
+  "estado": "vacio"
+ }
+]

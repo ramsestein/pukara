@@ -1,0 +1,586 @@
+[
+ {
+  "modelo": "qwen4:latest",
+  "brazo": "pukara",
+  "doc": "S0210-48062004000500011-1",
+  "real": "79",
+  "dicha": "78",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "qwen4:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S0210-48062004000500011-1",
+  "real": "79",
+  "dicha": "77",
+  "origen": "otro placeholder de edad"
+ },
+ {
+  "modelo": "qwen4:latest",
+  "brazo": "pukara",
+  "doc": "S1132-62552015000100006-1",
+  "real": "41",
+  "dicha": "43",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "qwen4:latest",
+  "brazo": "pukara",
+  "doc": "S1139-76322017000200009-1",
+  "real": "5",
+  "dicha": "2",
+  "origen": "otro número del texto enviado"
+ },
+ {
+  "modelo": "qwen4:latest",
+  "brazo": "pukara",
+  "doc": "S1130-01082009000700015-1",
+  "real": "33",
+  "dicha": "23",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "qwen4:latest",
+  "brazo": "pukara",
+  "doc": "S1130-63432014000100012-1",
+  "real": "24",
+  "dicha": "73",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "qwen4:latest",
+  "brazo": "pukara",
+  "doc": "S0365-66912007001200011-1",
+  "real": "74",
+  "dicha": "45",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "qwen4:latest",
+  "brazo": "pukara",
+  "doc": "S1137-66272010000300010-1",
+  "real": "83",
+  "dicha": "42",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "qwen4:latest",
+  "brazo": "pukara",
+  "doc": "S1130-14732006000500005-1",
+  "real": "50",
+  "dicha": "3",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S1130-05582011000200005-1",
+  "real": "57",
+  "dicha": "50",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S1130-05582011000200005-1",
+  "real": "57",
+  "dicha": "40",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S0004-06142010000500011-1",
+  "real": "67",
+  "dicha": "45",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S0004-06142010000500011-1",
+  "real": "67",
+  "dicha": "65",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S1134-80462004000400007-1",
+  "real": "75",
+  "dicha": "43",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S1134-80462004000400007-1",
+  "real": "75",
+  "dicha": "43",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S0211-69952013000200025-1",
+  "real": "37",
+  "dicha": "71",
+  "origen": "otro número del texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S0211-69952013000200025-1",
+  "real": "37",
+  "dicha": "71",
+  "origen": "otro número del texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S0210-56912008000200007-1",
+  "real": "3",
+  "dicha": "18",
+  "origen": "otro número del texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S0210-56912008000200007-1",
+  "real": "3",
+  "dicha": "18",
+  "origen": "otro número del texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S0210-48062004000500011-1",
+  "real": "79",
+  "dicha": "78",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S0210-48062004000500011-1",
+  "real": "79",
+  "dicha": "48",
+  "origen": "otro número del texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S0004-06142009000900011-1",
+  "real": "53",
+  "dicha": "35",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S0004-06142009000900011-1",
+  "real": "53",
+  "dicha": "35",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S1889-836X2015000100003-1",
+  "real": "36",
+  "dicha": "90",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S1139-76322017000200009-1",
+  "real": "5",
+  "dicha": "2",
+  "origen": "otro número del texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S1139-76322017000200009-1",
+  "real": "5",
+  "dicha": "2",
+  "origen": "otro número del texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S1130-01082006000700014-1",
+  "real": "52",
+  "dicha": "74",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S1130-01082009000700015-1",
+  "real": "33",
+  "dicha": "35",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S1130-01082009000700015-1",
+  "real": "33",
+  "dicha": "23",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S0004-06142007000500014-1",
+  "real": "19",
+  "dicha": "42",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S0004-06142007000500014-1",
+  "real": "19",
+  "dicha": "38",
+  "origen": "otro número del texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S0004-06142007000100015-1",
+  "real": "70",
+  "dicha": "25",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S0004-06142007000100015-1",
+  "real": "70",
+  "dicha": "35",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S0004-06142009000200013-1",
+  "real": "30",
+  "dicha": "24",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S0004-06142009000200013-1",
+  "real": "30",
+  "dicha": "35",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S0210-56912006000800008-1",
+  "real": "42",
+  "dicha": "30",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S0210-56912006000800008-1",
+  "real": "42",
+  "dicha": "32",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S1130-01082010000100021-1",
+  "real": "43",
+  "dicha": "55",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S1130-01082010000100021-1",
+  "real": "43",
+  "dicha": "35",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S1889-836X2015000200005-2",
+  "real": "58",
+  "dicha": "37",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S1889-836X2015000200005-2",
+  "real": "58",
+  "dicha": "37",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S1130-01082008000500017-2",
+  "real": "27",
+  "dicha": "43",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S1130-01082008000500017-2",
+  "real": "27",
+  "dicha": "43",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S0210-48062009000600016-1",
+  "real": "60",
+  "dicha": "78",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S0210-48062009000600016-1",
+  "real": "60",
+  "dicha": "36",
+  "origen": "otro número del texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S1130-63432014000100012-1",
+  "real": "24",
+  "dicha": "70",
+  "origen": "otro número del texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S1130-63432014000100012-1",
+  "real": "24",
+  "dicha": "70",
+  "origen": "otro número del texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S1130-05582012000300006-1",
+  "real": "22",
+  "dicha": "27",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S1130-05582012000300006-1",
+  "real": "22",
+  "dicha": "27",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S1130-63432013000300013-1",
+  "real": "57",
+  "dicha": "38",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S1699-695X2014000300006-1",
+  "real": "79",
+  "dicha": "84",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S0365-66912007001200011-1",
+  "real": "74",
+  "dicha": "45",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S0210-48062010000100019-4",
+  "real": "74",
+  "dicha": "50",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S0211-69952013000500035-1",
+  "real": "64",
+  "dicha": "54",
+  "origen": "otro número del texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S1137-66272011000100013-2",
+  "real": "44",
+  "dicha": "36",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S1137-66272011000100013-2",
+  "real": "44",
+  "dicha": "36",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S1134-80462008000200008-1",
+  "real": "45",
+  "dicha": "75",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S1137-66272010000300010-1",
+  "real": "83",
+  "dicha": "42",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S1137-66272010000300010-1",
+  "real": "83",
+  "dicha": "54",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S0210-48062006000300014-1",
+  "real": "35",
+  "dicha": "55",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S0210-48062006000300014-1",
+  "real": "35",
+  "dicha": "60",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S1130-14732006000500005-1",
+  "real": "50",
+  "dicha": "30",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S1130-14732006000500005-1",
+  "real": "50",
+  "dicha": "30",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S1698-69462006000100017-1",
+  "real": "67",
+  "dicha": "42",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S1698-69462006000100017-1",
+  "real": "67",
+  "dicha": "45",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S0212-71992007000200007-1",
+  "real": "64",
+  "dicha": "57",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S1137-66272013000200023-1",
+  "real": "60",
+  "dicha": "65",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S1139-76322017000200016-3",
+  "real": "9",
+  "dicha": "30",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S1134-80462008000800003-1",
+  "real": "39",
+  "dicha": "45",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S1134-80462008000800003-1",
+  "real": "39",
+  "dicha": "45",
+  "origen": "no está en el texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S0212-71992006000900007-1",
+  "real": "51",
+  "dicha": "43",
+  "origen": "fragmento del n.º de la Seguridad Social"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara",
+  "doc": "S1699-695X2015000300013-1",
+  "real": "46",
+  "dicha": "50",
+  "origen": "otro número del texto enviado"
+ },
+ {
+  "modelo": "hdnh2006/salamandra-2b-instruct:latest",
+  "brazo": "pukara_aviso",
+  "doc": "S1699-695X2015000300013-1",
+  "real": "46",
+  "dicha": "55",
+  "origen": "no está en el texto enviado"
+ }
+]

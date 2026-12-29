@@ -27,7 +27,7 @@ authors:
     orcid: "https://orcid.org/0009-0001-6878-2008"
     affiliation: "Hospital Clínic de Barcelona, Universitat de Barcelona"
 repository-code: "https://github.com/ramsestein/pukara"
-doi: "10.5281/zenodo.23938794"
+# doi: pending for v1.2.2 (v1.2.1: 10.5281/zenodo.23938794)
 keywords:
   - ollama
   - encryption
@@ -38,5 +38,5 @@ keywords:
   - spanish
   - clinical-nlp
 license: MIT
-version: 1.2.1
-date-released: 2026-11-05
+version: 1.2.2
+date-released: 2026-12-29

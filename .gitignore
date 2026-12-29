@@ -24,3 +24,8 @@ Thumbs.db
 # Logs locales
 *.log
 eval/results/.diagnosis_cache.jsonl
+
+# Hojas de revisión ciega (contienen los textos del corpus) y su clave
+eval/llm/resultados/*.xlsx
+eval/llm/resultados/clave_no_abrir*.json
+eval/llm/resultados/sexo.json

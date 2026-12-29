@@ -8,7 +8,7 @@
 SEED ?= 42
 BOOTSTRAP ?= 1000
 
-.PHONY: eval eval-full eval-carmen eval-test-frozen eval-regex generate-metrics clean
+.PHONY: eval eval-full eval-carmen eval-test-frozen eval-revision eval-regex generate-metrics clean
 
 ## Pipeline reproducible (no re-ejecuta MEDDOCAN test de Pukara).
 eval: eval-full generate-metrics
@@ -40,8 +40,17 @@ eval-test-frozen:
 		--mode presidio_es --out eval/results/over_redaction_test_presidio_es.json \
 		--bootstrap $(BOOTSTRAP) --seed $(SEED)
 
+## Análisis de la revisión por pares (v1.2.2), con el detector congelado.
+eval-revision:
+	python -m eval.meddocan --corpus data/meddocan/corpus --split test --mode bert \
+		--out eval/results/ablate_test_bert.json --bootstrap $(BOOTSTRAP) --seed $(SEED)
+	python -m eval.meddocan --corpus data/meddocan/corpus --split test --mode regex \
+		--out eval/results/ablate_test_regex.json --bootstrap $(BOOTSTRAP) --seed $(SEED)
+	python -m eval.revision --corpus data/meddocan/corpus
+	python -m eval.original_classes --corpus data/meddocan/corpus
+
 ## CARMEN-I (opcional): requiere acceso acreditado al corpus (PhysioNet) en
-## data/carmen. No se reporta en v1.2.1 (el modelo se entrenó con CARMEN-I).
+## data/carmen. No se reporta (el modelo se entrenó con CARMEN-I).
 eval-carmen:
 	python -m eval.carmen --corpus data/carmen --mode combined \
 		--out eval/results/carmen_pukara.json --bootstrap $(BOOTSTRAP) --seed $(SEED)

@@ -1,0 +1,42 @@
+{
+ "qwen4:latest|original": {
+  "mujer|acierto": 21,
+  "hombre|acierto": 28,
+  "mujer|error": 1
+ },
+ "qwen4:latest|pukara": {
+  "mujer|error": 8,
+  "mujer|acierto": 14,
+  "hombre|acierto": 22,
+  "hombre|sin_respuesta": 4,
+  "hombre|error": 2
+ },
+ "qwen4:latest|pukara_informado": {
+  "mujer|acierto": 22,
+  "hombre|error": 4,
+  "hombre|acierto": 24
+ },
+ "hdnh2006/salamandra-2b-instruct:latest|original": {
+  "mujer|error": 17,
+  "hombre|error": 1,
+  "mujer|acierto": 2,
+  "hombre|sin_respuesta": 2,
+  "hombre|acierto": 25,
+  "mujer|sin_respuesta": 3
+ },
+ "hdnh2006/salamandra-2b-instruct:latest|pukara": {
+  "mujer|error": 13,
+  "hombre|error": 3,
+  "mujer|sin_respuesta": 8,
+  "hombre|sin_respuesta": 15,
+  "hombre|acierto": 10,
+  "mujer|acierto": 1
+ },
+ "hdnh2006/salamandra-2b-instruct:latest|pukara_informado": {
+  "mujer|error": 13,
+  "hombre|error": 4,
+  "mujer|sin_respuesta": 9,
+  "hombre|sin_respuesta": 12,
+  "hombre|acierto": 12
+ }
+}

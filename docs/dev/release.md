@@ -1,72 +1,51 @@
-# Release procedure — v1.2.0 (prepared, NOT executed)
+# Release procedure
 
-This procedure is documented but **not run** in this pass. Run it only after the
-third evaluation pass is merged and `docs/dev/handoff.md` leaves no open
-questions.
+The version has a single source of truth, `src.__version__`; `pyproject.toml`
+reads it. `README.md`, `CITATION.cff`, `.zenodo.json` and `docs/CHANGELOG.md`
+repeat it and must agree.
 
-## 0. Required prior state
+## 1. Results
 
-- `make eval` regenerates `docs/metrics.md` from `eval/results/*.json`; **no
-  README figure comes from any other source**.
-- Every JSON under `eval/results/` carries `code_revision`, `generated` and
-  `"dirty": false`. `meddocan.json` (Pukara test) is frozen and never re-run.
-- The detector is frozen in tag `eval-frozen-v2` (or later) and `MEDDOCAN/test`
-  ran exactly once for Pukara (see `docs/dev/handoff.md`).
+- The detector is frozen (`eval-frozen-v2`, `tests/test_frozen_detector.py`).
+  `meddocan.json`, the Presidio baselines and the over-redaction results are not
+  regenerated unless a re-run is documented in `eval/PROTOCOL.md`.
+- Every JSON directly under `eval/results/` must carry `code_revision` and
+  `"dirty": false`. Commit the code first, run the evaluation on the clean tree
+  and commit the results afterwards.
+- `make generate-metrics` renders `docs/metrics.md`. No figure in the
+  documentation comes from any other source, except the LLM experiment
+  (`eval/llm/`).
 
-## 1. Pre-release checks
+## 2. Checks
 
 ```bash
-python -m pytest -q \
-  --cov=src.secure --cov=src.proxy --cov-fail-under=85 --cov-report=term-missing
 ruff check src tests eval
+python -m pytest -q --cov=src.secure --cov=src.proxy --cov-fail-under=85
 pip-audit -r requirements.txt
 ```
 
-## 2. Tag and release
+CI must be green on `main` (Python 3.9 to 3.12, Docker image, CodeQL).
+
+## 3. DOI
+
+1. In Zenodo, create a new version of the record and **reserve the DOI** without
+   publishing.
+2. Put the DOI in `README.md` (metadata table) and `CITATION.cff` (`doi`).
+3. Commit, wait for CI and tag:
 
 ```bash
-git checkout main
-git tag -a v1.2.0 -m "Pukara v1.2.0"
-git push origin v1.2.0
+git tag -a vX.Y.Z -m "Pukara vX.Y.Z"
+git push origin vX.Y.Z
 ```
 
-`pyproject.toml` reads the version from `src.__version__` (single source of
-truth), currently `1.2.0`.
+4. Publish the GitHub release for the tag and download its source ZIP.
+5. Upload the ZIP to the Zenodo draft, check authors, licence and version, and
+   publish.
 
-## 3. Zenodo
+## 4. v1.2.2
 
-- The repository must be linked to a Zenodo record (GitHub ↔ Zenodo
-  integration).
-- `CITATION.cff` (root) and `.zenodo.json` (root) carry `TODO` markers for
-  ORCIDs and the SoftwareX DOI; fill them before archiving.
-- Draft a new version in Zenodo for tag `v1.2.0`, verify the metadata (authors,
-  MIT license, version 1.2.0) and publish. The DOI is then added to the README
-  metadata table (currently "Pending").
-
-## 4. Final checklist (fourth pass, not executed)
-
-- [x] `LICENSE` and `CITATION.cff` at the repository root.
-- [x] `"dirty": false` in every `eval/results/*.json`.
-- [x] CI-equivalent checks green locally: `ruff check src tests eval`, `pytest`
-      (93 tests, coverage 91.5 % on `secure.py`/`proxy.py`), `pip-audit`.
-- [x] Detector frozen: `tests/test_frozen_detector.py` and
-      `git diff eval-frozen-v2 HEAD -- src/anonymizer.py` limited to
-      restoration/escape.
-- [x] Three-column comparison (Pukara / Presidio OOTB / Presidio ES) and
-      leakage attribution in `docs/metrics.md`.
-- [ ] Run `make eval` on a clean tree and commit any regenerated artifacts; the
-      frozen test JSONs are not touched by `make eval`.
-- [ ] CI green on GitHub across the full matrix (3.9–3.12 + Docker build).
-- [ ] Tag `v1.2.0` and publish the GitHub release.
-- [ ] Archive in Zenodo (new version for `v1.2.0`), obtain the DOI.
-- [ ] Add the DOI to `README.md`, `CITATION.cff` and `.zenodo.json`.
-- [ ] From here on, `eval/results/` is frozen (no regeneration).
-
-The tag, the Zenodo archive and the DOI are done **by the author by hand** when
-the release is approved.
-
-## 5. SoftwareX submission
-
-- The DOI from step 3 goes into the SoftwareX manuscript metadata.
-- `docs/dev/handoff.md` lists which manuscript claims are backed by which
-  `eval/results/*.json` (sections "Second pass", "Third pass" and "Fourth pass").
+- [x] Version, changelog and documentation.
+- [x] Peer-review analyses on a clean tree and `docs/metrics.md` regenerated.
+- [x] LLM experiments archived in `eval/llm/`.
+- [ ] DOI reserved in Zenodo and added to `README.md` and `CITATION.cff`.
+- [ ] Tag, GitHub release and Zenodo publication.
