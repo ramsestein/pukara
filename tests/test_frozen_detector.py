@@ -14,6 +14,8 @@ import hashlib
 import subprocess
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parent.parent
 FILE = ROOT / "src" / "anonymizer.py"
 
@@ -54,6 +56,10 @@ def _frozen_source() -> str:
     ).decode("utf-8")
 
 
+@pytest.mark.skipif(
+    not (ROOT / ".git").exists(),
+    reason="copia sin historial de git (p. ej. el ZIP de la release)",
+)
 def test_deteccion_congelada():
     current = FILE.read_text(encoding="utf-8")
     frozen = _frozen_source()
